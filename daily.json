@@ -1,24 +1,24 @@
 {
- "date": "2026-11-28",
- "dayOfYear": 332,
- "verse": "“O gün ki ne mal fayda verir ne oğullar! Allah’a arınmış bir kalp ile gelen başka.” ",
- "verseSource": "(Şu'arâ, 26/88-89)",
- "hadith": "“Kulun Rabbine en yakın olduğu (an) secde hâlidir.Öyleyse (secdede iken) çokça dua ediniz.”",
- "hadithSource": "(Müslim, \"Salât\", 215)",
- "pray": "\"Mümin kardeşlerimizin halleriyle hallenebilmeyi, dertleriyle dertlenebilmeyi, acılarını acımız, sevinçlerini sevincimiz bilmeyi nasip eyle Allah’ım.\" ",
+ "date": "2026-11-29",
+ "dayOfYear": 333,
+ "verse": "\"Gökleri, yeri ve bu ikisi içinde yaydığı canlıları yaratması, O'nun varlığının delillerindendir. O, dilediği zaman, onları bir araya getirmeye de gücü yetendir.\" ",
+ "verseSource": "(Şu'arâ, 42/29)",
+ "hadith": "“Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.”",
+ "hadithSource": "(Tirmizî, “Birr ”, 15)",
+ "pray": "\"Bizleri, insanlığın barış ve huzuru için hayrın anahtarı şerrin kilidi olanlardan eyle Allah’ım.\"",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "an dem Tag, da weder Besitz noch Söhne (jemandem) nützen, außer, wer zu Allah mit heilem Herzen kommt.\"",
+   "verse": "Und zu Seinen Zeichen gehört die Erschaffung der Himmel und der Erde und das, was Er an Tieren in ihnen beiden sich ausbreiten läßt. Und Er hat die Macht, sie zu versammeln, wenn Er will.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
   },
   "en": {
-   "verse": "The Day whereon neither wealth nor sons will avail, Except him who brings to Allah a clean heart [clean from Shirk (polytheism) and Nifaq (hypocrisy)].",
+   "verse": "And among His Ayat (proofs, evidences, lessons, signs, etc.) is the creation of the heavens and the earth, and whatever moving (living) creatures He has dispersed in them both. And He is All-Potent over their assembling (i.e. resurrecting them on the Day of Resurrection after their death, and dispersion of their bodies) whenever He will.",
    "verseCredit": "Hilali & Khan, King Fahd Complex"
   },
   "ar": {
-   "verse": "يَوْمَ لَا يَنفَعُ مَالٌۭ وَلَا بَنُونَ إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍۢ سَلِيمٍۢ",
+   "verse": "وَمِنْ ءَايَٰتِهِۦ خَلْقُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَثَّ فِيهِمَا مِن دَآبَّةٍۢ ۚ وَهُوَ عَلَىٰ جَمْعِهِمْ إِذَا يَشَآءُ قَدِيرٌۭ",
    "verseCredit": "Mushaf (Uthmani)"
   }
  }
