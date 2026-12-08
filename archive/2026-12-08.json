@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "dayOfYear": 342,
+ "verse": "\"Allah, kendisinden başka hiçbir ilah bulunmayandır. Mü'minler yalnız Allah'a tevekkül etsinler.\"",
+ "verseSource": "(Tegâbün, 64/13)",
+ "hadith": "“Müslüman, dilinden ve elinden insanların selâmette olduğu kişidir. Mümin ise insanların canları ve malları konusunda (kendilerine zarar vermeyeceğinden) emin oldukları kişidir.”",
+ "hadithSource": "(Nesâî, \"Îmân ve şerâiuh\", 8)",
+ "pray": "\"Bizlere; Allaha ve Peygambere itaat eden, ana ve babasına hürmet eden, insanlığa hizmet eden hayırlı evlatlar ve nesiller bahşeyle Allah'ım.\"",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Allah - es gibt keinen Gott außer Ihm. Und auf Allah sollen sich die Gläubigen verlassen.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
+  },
+  "en": {
+   "verse": "Allah! La ilaha illa Huwa (none has the right to be worshipped but He), and in Allah (Alone), therefore, let the believers put their trust.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex"
+  },
+  "ar": {
+   "verse": "ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ ۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+   "verseCredit": "Mushaf (Uthmani)"
+  }
+ }
+}
