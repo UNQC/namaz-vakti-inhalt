@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-10",
+ "dayOfYear": 344,
+ "verse": "\"Ey iman edenler! Allah'tan korkun ve doğrularla beraber olun.\" ",
+ "verseSource": "(Tevbe, 9/119)",
+ "hadith": "“Müslüman, Müslümanın kardeşidir. Kusurunu açıkça söylemeden, bir Müslümanın diğerine herhangi bir ayıplı malı satması helâl değildir.”",
+ "hadithSource": "(İbn Mâce, \"Ticâret\", 45)",
+ "pray": "\"Yetimleri, öksüzleri, garipleri, kimsesizleri mahzun ve boynu bükük bırakma. Allah'ım\".",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "O ihr, die ihr glaubt, fürchtet Allah und seid mit den Wahrhaftigen!",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
+  },
+  "en": {
+   "verse": "O you who believe! Be afraid of Allah, and be with those who are true (in words and deeds).",
+   "verseCredit": "Hilali & Khan, King Fahd Complex"
+  },
+  "ar": {
+   "verse": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَكُونُوا۟ مَعَ ٱلصَّٰدِقِينَ",
+   "verseCredit": "Mushaf (Uthmani)"
+  }
+ }
+}
