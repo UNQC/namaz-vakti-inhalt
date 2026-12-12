@@ -1,24 +1,24 @@
 {
- "date": "2026-12-11",
- "dayOfYear": 345,
- "verse": "\"Allah'ın mescitlerini, ancak Allah'a ve ahiret gününe inanan, namazı dosdoğru kılan, zekâtı veren ve Allah'tan başkasından korkmayan kimseler imar eder. İşte onların doğru yolu bulanlardan olmaları umulur.\"",
- "verseSource": "(Tevbe, 9/18)",
- "hadith": "“Nasıl yaşarsanız öyle ölürsünüz. Nasıl ölürseniz öyle dirilirsiniz!” ",
- "hadithSource": "(Müslim, “Cennet”, 83-84)",
- "pray": "\"Bizi sen sevgisiz,susuz,havasız; Ve vatansız bırakma Allah'ım! \nMüslümanlıkla yoğrulan yurdu, Müslümansız bırakma Allah'ım!\"",
- "praySource": "Arif Nihat ASYA",
+ "date": "2026-12-12",
+ "dayOfYear": 346,
+ "verse": "\"İman edip hicret eden ve Allah yolunda mallarıyla, canlarıyla cihad eden kimselerin mertebeleri, Allah katında daha üstündür. İşte onlar, başarıya erenlerin ta kendileridir.\"",
+ "verseSource": "(Tevbe, 9/20)",
+ "hadith": "“Nefsim kudret elinde olan Allah’a yemin ederim ki, ya iyiliği emir ve kötülükten men edersiniz, yahut Allah Teâla size toplumsal kargaşa (azap) verir. Sonra kurtulmak için Allah’a yalvarırsınız da duanız kabul edilmez.”",
+ "hadithSource": "(Tirmizî, \"Fiten,9)",
+ "pray": "\"Bizleri ödeyemeyeceğimiz borçtan, taşıyamayacağımız kederden, tahammül edemeyeceğimiz acıdan muhafaza eyle Allah'ım.\" ",
+ "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Gewiß, Allahs Gebetsstätten bevölkert nur, wer an Allah und den Jüngsten Tag glaubt, das Gebet verrichtet, die Abgabe entrichtet und niemanden außer Allah fürchtet. Diese aber werden vielleicht zu den Rechtgeleiteten gehören.",
+   "verse": "Diejenigen, die glauben und ausgewandert sind und sich auf Allahs Weg mit ihrem Besitz und ihrer eigenen Person abgemüht haben, haben einen größeren Vorzug bei Allah. Das sind die Erfolgreichen.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
   },
   "en": {
-   "verse": "The Mosques of Allah shall be maintained only by those who believe in Allah and the Last Day; perform As-Salat (Iqamat-as-Salat), and give Zakat and fear none but Allah. It is they who are expected to be on true guidance.",
+   "verse": "Those who believed (in the Oneness of Allah - Islamic Monotheism) and emigrated and strove hard and fought in Allah's Cause with their wealth and their lives are far higher in degree with Allah. They are the successful.",
    "verseCredit": "Hilali & Khan, King Fahd Complex"
   },
   "ar": {
-   "verse": "إِنَّمَا يَعْمُرُ مَسَٰجِدَ ٱللَّهِ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمْ يَخْشَ إِلَّا ٱللَّهَ ۖ فَعَسَىٰٓ أُو۟لَٰٓئِكَ أَن يَكُونُوا۟ مِنَ ٱلْمُهْتَدِينَ",
+   "verse": "ٱلَّذِينَ ءَامَنُوا۟ وَهَاجَرُوا۟ وَجَٰهَدُوا۟ فِى سَبِيلِ ٱللَّهِ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ أَعْظَمُ دَرَجَةً عِندَ ٱللَّهِ ۚ وَأُو۟لَٰٓئِكَ هُمُ ٱلْفَآئِزُونَ",
    "verseCredit": "Mushaf (Uthmani)"
   }
  }
