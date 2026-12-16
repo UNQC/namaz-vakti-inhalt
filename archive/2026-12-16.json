@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-16",
+ "dayOfYear": 350,
+ "verse": "\"O gün kimseye, hiç mi hiç zulmedilmez. Size ancak işlemekte olduğunuz şeylerin karşılığı verilir.\"",
+ "verseSource": "(Yâsîn, 36/54)",
+ "hadith": "“Sabahın aydınlığını var eden, geceyi dinlenme vakti yapan, güneşi ve ayı hesap vasıtası yapan Allahım! Bana borçlarımı ödemeyi ihsan eyle, benden fakirliği gider, kulağımı, gözümü ve kuvvetimi Senin yolunda kullanmayı nasip eyle.”",
+ "hadithSource": "(Malik, \"Dua\", No: 495)",
+ "pray": "\"Ecel şerbetini içeceğimiz son nefesimizde, Kelime-i şahadet getirerek, ruhumuzu teslim edebilmeyi, iman ve selim bir kalp ile huzuruna gelebilmeyi cümlemize nasip ve \nmüyesser eyle Allah’ım.\"",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Heute wird keiner Seele irgendein Unrecht zugefügt. Und euch wird nur das vergolten, was ihr zu tun pflegtet.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
+  },
+  "en": {
+   "verse": "This Day (Day of Resurrection), none will be wronged in anything, nor will you be requited anything except that which you used to do.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex"
+  },
+  "ar": {
+   "verse": "فَٱلْيَوْمَ لَا تُظْلَمُ نَفْسٌۭ شَيْـًۭٔا وَلَا تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ",
+   "verseCredit": "Mushaf (Uthmani)"
+  }
+ }
+}
