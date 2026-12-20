@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-20",
+ "dayOfYear": 354,
+ "verse": "\"Şüphesiz gece ve gündüzün ardarda değişmesinde, Allah'ın göklerde ve yeryüzünde yarattığı şeylerde, Allah'a karşı gelmekten sakınan bir toplum için pek çok deliller vardır.\"",
+ "verseSource": "(Yûnus, 10/6)",
+ "hadith": "“Sevabı en çabuk olan taat, yakın akrabaları gözetmektir.” ",
+ "hadithSource": "(İbn Mâce, “Zühd” , 23)",
+ "pray": "\"Allah'ım selâm sensin. Selâmet ve esenlik sendendir. Ey azamet ve kerem sahibi Allahım, sen hayır ve bereketi çok olansın.”",
+ "praySource": "(Müslim, \"Mesâcid\", 135, 136)",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Gewiß, in dem Unterschied von Nacht und Tag und in dem, was Allah in den Himmeln und auf der Erde erschaffen hat, sind wahrlich Zeichen für Leute, die gottesfürchtig sind.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
+  },
+  "en": {
+   "verse": "Verily, in the alternation of the night and the day and in all that Allah has created in the heavens and the earth are Ayat (proofs, evidences, verses, lessons, signs, revelations, etc.) for those people who keep their duty to Allah, and fear Him much.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex"
+  },
+  "ar": {
+   "verse": "إِنَّ فِى ٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ وَمَا خَلَقَ ٱللَّهُ فِى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ لَءَايَٰتٍۢ لِّقَوْمٍۢ يَتَّقُونَ",
+   "verseCredit": "Mushaf (Uthmani)"
+  }
+ }
+}
