@@ -8,21 +8,27 @@
  "pray": "\"Allah'ım! İyilikleri sadece sen verirsin; kötülükleri yalnız sen giderirsin. Günahtan kaçacak güç, ibâdet edecek kuvvet ancak senin yardımınla kazanılabilir.\"",
  "praySource": "(Ebû Dâvûd, \"Tıb\", 24)",
  "source": "T.C. Diyanet İşleri Başkanlığı",
- "vecizeIndex": 1966,
- "vecize": "Hem şükür içinde, sâfî bir iman var, hâlis bir tevhid bulunur.",
- "vecizeSource": "Mektûbat, Yirmi Sekizinci Mektup, Beşinci Risale olan Beşinci Mesele",
  "translations": {
   "de": {
    "verse": "Sicherlich, über Allahs Gefolgsleute soll keine Furcht kommen, noch sollen sie traurig sein, diejenigen, die glauben und gottesfürchtig sind.",
-   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex"
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Wer von euch ein Unrecht sieht, soll es, wenn er dazu in der Lage ist, mit seinen Taten ändern. Ist er dazu nicht in der Lage, soll er es mit seinen Worten ändern. \nIst er auch dazu nicht in der Lage, soll er es zumindest in seinem Herzen ablehnen – denn dies ist die geringste Pflicht, die der Glaube verlangt.“",
+   "pray": "„Oh Gott! Nur du schenkst das Gute; nur du beseitigst das Böse. Die Kraft, der Sünde zu entfliehen, und die Stärke, zu beten, lassen sich nur mit deiner Hilfe erlangen.“",
+   "machine": true
   },
   "en": {
    "verse": "No doubt! Verily, the Auliya' of Allah [i.e. those who believe in the Oneness of Allah and fear Allah much (abstain from all kinds of sins and evil deeds which he has forbidden), and love Allah much (perform all kinds of good deeds which He has ordained)], no fear shall come upon them nor shall they grieve, Those who believed (in the Oneness of Allah - Islamic Monotheism), and used to fear Allah much (by abstaining from evil deeds and sins and by doing righteous deeds).",
-   "verseCredit": "Hilali & Khan, King Fahd Complex"
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“Whoever among you witnesses an evil deed should, if they are able, change it with their own hands. If they are unable to do so, they should change it with their tongue. \nIf they are unable to do even that, then they should abhor it in their hearts; for this is the minimum duty required by faith.”",
+   "pray": "\"O God! You alone bestow blessings; You alone remove misfortunes. The strength to avoid sin and the vigour to worship can only be attained through Your help.\"",
+   "machine": true
   },
   "ar": {
    "verse": "أَلَآ إِنَّ أَوْلِيَآءَ ٱللَّهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ ٱلَّذِينَ ءَامَنُوا۟ وَكَانُوا۟ يَتَّقُونَ",
-   "verseCredit": "Mushaf (Uthmani)"
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«من منكم رأى شرًّا، فليغيره بيده إن استطاع. وإن لم يستطع، فليغيره بلسانه. \nوإن لم يستطع ذلك أيضًا، فليكرهه في قلبه، فهذا هو أدنى حد من المسؤولية التي يقتضيها الإيمان.»",
+   "pray": "\"يا الله! أنت وحدك تمنح الخير؛ وأنت وحدك تزيل الشر. والقوة اللازمة للهروب من الذنب، والقوة اللازمة للعبادة، لا يمكن اكتسابهما إلا بمساعدتك.\"",
+   "machine": true
   }
  }
 }
