@@ -118,6 +118,19 @@ def deepl(texts: list[str], target: str, key: str) -> list[str] | None:
         return None
 
 
+def vecize_for(day: dt.date) -> tuple[int, str, str]:
+    """Vecize des Tages, gleiche Rechnung wie in der App (Vecizeler.indexFor)."""
+    rows = [line.split("\t") for line in (ROOT / "tools" / "vecizeler.tsv").read_text("utf-8").splitlines()]
+    rows = [r for r in rows if len(r) >= 2 and r[0].strip()]
+    if not rows:
+        return -1, "", ""
+    step = 1103
+    while __import__("math").gcd(step, len(rows)) != 1:
+        step += 1
+    index = ((day - dt.date(1970, 1, 1)).days * step) % len(rows)
+    return index, rows[index][0], rows[index][1]
+
+
 def main() -> int:
     email, password = os.environ.get("DIYANET_EMAIL"), os.environ.get("DIYANET_PASSWORD")
     if not email or not password:
@@ -163,6 +176,18 @@ def main() -> int:
         print("DeepL-Uebersetzungen erstellt.")
     elif not key:
         print("Kein DEEPL_API_KEY hinterlegt, Hadis und Dua bleiben auf Tuerkisch.")
+    # Vecize aus der Risale-i Nur: Original mitliefern, damit die App prueft, ob die Uebersetzung zum angezeigten Satz passt
+    index, vecize, vecize_source = vecize_for(dt.date.fromisoformat(today))
+    if vecize:
+        content["vecizeIndex"] = index
+        content["vecize"] = vecize
+        content["vecizeSource"] = vecize_source
+        if key:
+            for lang, target in DEEPL_TARGETS.items():
+                out = deepl([vecize], target, key)
+                if out:
+                    translations.setdefault(lang, {}).update({"vecize": out[0].strip(), "machine": True})
+            print("Vecize uebersetzt.")
     content["translations"] = {k: v for k, v in translations.items() if v}
     text = json.dumps(content, ensure_ascii=False, indent=1)
     (ROOT / "daily.json").write_text(text + "\n", "utf-8")
