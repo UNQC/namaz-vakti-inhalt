@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "dayOfYear": 356,
+ "verse": "\"Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.\"",
+ "verseSource": "(Yûnus, 10/7-8)",
+ "hadith": "“Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.\"",
+ "hadithSource": "(Müslim, “Îmân”, 168; Tirmizî, “Birr”,79)",
+ "pray": "\"Allah'ım! Beni nimetlerinin ve cennetlerinin güzel kokularından mahrum etme.\" ",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Diejenigen nun, die nicht die Begegnung mit Uns erwarten und mit dem diesseitigen Leben zufrieden sind und darin Ruhe finden, und die gegenüber Unseren Zeichen unachtsam sind, deren Zufluchtsort wird das (Höllen)feuer sein für das, was sie erworben haben.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Diejenigen, die Lügen verbreiten, dürfen (solange sie ihre Strafe nicht verbüßt haben oder begnadigt wurden) nicht ins Paradies eintreten.“",
+   "pray": "„Oh Gott! Entziehe mir nicht die herrlichen Düfte Deiner Gaben und Deines Paradieses.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Verily, those who hope not for their meeting with Us, but are pleased and satisfied with the life of the present world, and those who are heedless of Our Ayat (proofs, evidences, verses, lessons, signs, revelations, etc.), Those, their abode will be the Fire, because of what they used to earn.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“Those who break their word (unless they have served their punishment or been pardoned) shall not enter Paradise.”",
+   "pray": "\"O God! Do not deprive me of the sweet scents of Your blessings and Your Paradises.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "إِنَّ ٱلَّذِينَ لَا يَرْجُونَ لِقَآءَنَا وَرَضُوا۟ بِٱلْحَيَوٰةِ ٱلدُّنْيَا وَٱطْمَأَنُّوا۟ بِهَا وَٱلَّذِينَ هُمْ عَنْ ءَايَٰتِنَا غَٰفِلُونَ أُو۟لَٰٓئِكَ مَأْوَىٰهُمُ ٱلنَّارُ بِمَا كَانُوا۟ يَكْسِبُونَ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«لن يدخل الجنة من ينقل الكلام (ما لم يقضِ عقوبته أو يُعفى عنه).»",
+   "pray": "\"يا الله! لا تحرمني من روائح نعمك وجنتك العطرة.\"",
+   "machine": true
+  }
+ }
+}
