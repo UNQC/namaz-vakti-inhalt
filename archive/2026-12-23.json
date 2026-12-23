@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-23",
+ "dayOfYear": 357,
+ "verse": "“Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.”",
+ "verseSource": "(En’âm, 6/155)",
+ "hadith": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi derece daha faziletlidir.”\t(Buharî, “Ezân”, 30; Müslim, “Mesâcid”, 249)\tAllah’ım! Günahlarımızı, yaptığımız haksızlıkları, saçmalıklarımızı, bilerek ve ciddi olarak yaptıklarımızıbağışla, bunların hepsi bizde mevcuttur.\"",
+ "hadithSource": "(Hâkim, \"De’avât\",No:1916)",
+ "pray": "",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Und dies ist ein Buch, das Wir (als Offenbarung) hinabgesandt haben, ein gesegnetes (Buch). So folgt ihm und seid gottesfürchtig, auf daß ihr Erbarmen finden möget!",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Das Gebet in der Gemeinschaft ist um siebenundzwanzig Grade verdienstvoller als das Gebet, das man allein verrichtet.“ (Bukhari, „Adhan“, 30; Muslim, „Masajid“, 249)\t„O Allah! Vergib uns unsere Sünden, unsere Ungerechtigkeiten, unsere Torheiten und all das, was wir wissentlich und ernsthaft begangen haben – all dies ist in uns vorhanden.“",
+   "pray": "",
+   "machine": true
+  },
+  "en": {
+   "verse": "And this is a blessed Book (the Quran) which We have sent down, so follow it and fear Allah (i.e. do not disobey His Orders), that you may receive mercy (i.e. saved from the torment of Hell).",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“Prayer performed in congregation is twenty-seven degrees more virtuous than prayer performed alone.”  (Bukhari, “Adhan”, 30; Muslim, “Masajid”, 249)\t“O Allah! Forgive our sins, the injustices we have committed, our follies, and the things we have done knowingly and seriously; for all of these are present within us.”",
+   "pray": "",
+   "machine": true
+  },
+  "ar": {
+   "verse": "وَهَٰذَا كِتَٰبٌ أَنزَلْنَٰهُ مُبَارَكٌۭ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«الصلاة في الجماعة أفضل بسبعة وعشرين درجة من الصلاة منفرداً.» (البخاري، «الأذان»، 30؛ مسلم، «المساجد»، 249)\t«اللهم اغفر لنا ذنوبنا، وما ارتكبناه من ظلم، وما ارتكبناه من حماقات، وما فعلناه عن علم وبجدية، فكل ذلك موجود فينا.»",
+   "pray": "",
+   "machine": true
+  }
+ }
+}

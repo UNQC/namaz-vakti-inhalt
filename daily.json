@@ -1,33 +1,33 @@
 {
- "date": "2026-12-22",
- "dayOfYear": 356,
- "verse": "\"Şüphesiz bize kavuşacağını ummayan ve dünya hayatına razı olup onunla yetinerek tatmin olan kimseler ile âyetlerimizden gafil olanlar var ya işte onların kazanmakta oldukları günahlar yüzünden, varacakları yer ateştir.\"",
- "verseSource": "(Yûnus, 10/7-8)",
- "hadith": "“Söz taşıyanlar (cezalarını çekmeden ya da affedilmedikçe) cennete giremez.\"",
- "hadithSource": "(Müslim, “Îmân”, 168; Tirmizî, “Birr”,79)",
- "pray": "\"Allah'ım! Beni nimetlerinin ve cennetlerinin güzel kokularından mahrum etme.\" ",
+ "date": "2026-12-23",
+ "dayOfYear": 357,
+ "verse": "“Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.”",
+ "verseSource": "(En’âm, 6/155)",
+ "hadith": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi derece daha faziletlidir.”\t(Buharî, “Ezân”, 30; Müslim, “Mesâcid”, 249)\tAllah’ım! Günahlarımızı, yaptığımız haksızlıkları, saçmalıklarımızı, bilerek ve ciddi olarak yaptıklarımızıbağışla, bunların hepsi bizde mevcuttur.\"",
+ "hadithSource": "(Hâkim, \"De’avât\",No:1916)",
+ "pray": "",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Diejenigen nun, die nicht die Begegnung mit Uns erwarten und mit dem diesseitigen Leben zufrieden sind und darin Ruhe finden, und die gegenüber Unseren Zeichen unachtsam sind, deren Zufluchtsort wird das (Höllen)feuer sein für das, was sie erworben haben.",
+   "verse": "Und dies ist ein Buch, das Wir (als Offenbarung) hinabgesandt haben, ein gesegnetes (Buch). So folgt ihm und seid gottesfürchtig, auf daß ihr Erbarmen finden möget!",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Diejenigen, die Lügen verbreiten, dürfen (solange sie ihre Strafe nicht verbüßt haben oder begnadigt wurden) nicht ins Paradies eintreten.“",
-   "pray": "„Oh Gott! Entziehe mir nicht die herrlichen Düfte Deiner Gaben und Deines Paradieses.“",
+   "hadith": "„Das Gebet in der Gemeinschaft ist um siebenundzwanzig Grade verdienstvoller als das Gebet, das man allein verrichtet.“ (Bukhari, „Adhan“, 30; Muslim, „Masajid“, 249)\t„O Allah! Vergib uns unsere Sünden, unsere Ungerechtigkeiten, unsere Torheiten und all das, was wir wissentlich und ernsthaft begangen haben – all dies ist in uns vorhanden.“",
+   "pray": "",
    "machine": true
   },
   "en": {
-   "verse": "Verily, those who hope not for their meeting with Us, but are pleased and satisfied with the life of the present world, and those who are heedless of Our Ayat (proofs, evidences, verses, lessons, signs, revelations, etc.), Those, their abode will be the Fire, because of what they used to earn.",
+   "verse": "And this is a blessed Book (the Quran) which We have sent down, so follow it and fear Allah (i.e. do not disobey His Orders), that you may receive mercy (i.e. saved from the torment of Hell).",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Those who bear false witness (unless they have served their sentence or been pardoned) shall not enter Paradise.”",
-   "pray": "\"O God! Do not deprive me of the sweet scents of Your blessings and Your Paradises.\"",
+   "hadith": "“Prayer performed in congregation is twenty-seven degrees more virtuous than prayer performed alone.”  (Bukhari, “Adhan”, 30; Muslim, “Masajid”, 249)\t“O Allah! Forgive our sins, the injustices we have committed, our follies, and the things we have done knowingly and seriously; for all of these are present within us.”",
+   "pray": "",
    "machine": true
   },
   "ar": {
-   "verse": "إِنَّ ٱلَّذِينَ لَا يَرْجُونَ لِقَآءَنَا وَرَضُوا۟ بِٱلْحَيَوٰةِ ٱلدُّنْيَا وَٱطْمَأَنُّوا۟ بِهَا وَٱلَّذِينَ هُمْ عَنْ ءَايَٰتِنَا غَٰفِلُونَ أُو۟لَٰٓئِكَ مَأْوَىٰهُمُ ٱلنَّارُ بِمَا كَانُوا۟ يَكْسِبُونَ",
+   "verse": "وَهَٰذَا كِتَٰبٌ أَنزَلْنَٰهُ مُبَارَكٌۭ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«لن يدخل الجنة من ينقل الكلام (ما لم يقضِ عقوبته أو يُعفى عنه).»",
-   "pray": "\"يا الله! لا تحرمني من روائح نعمك وجنتك العطرة.\"",
+   "hadith": "«الصلاة في الجماعة أفضل بسبعة وعشرين درجة من الصلاة منفرداً.» (البخاري، «الأذان»، 30؛ مسلم، «المساجد»، 249)\t«اللهم اغفر لنا ذنوبنا، وما ارتكبناه من ظلم، وما ارتكبناه من حماقات، وما فعلناه عن علم وبجدية، فكل ذلك موجود فينا.»",
+   "pray": "",
    "machine": true
   }
  }
