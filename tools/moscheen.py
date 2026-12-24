@@ -176,6 +176,78 @@ def dedupe(places):
     return sorted(kept, key=lambda e: e["i"])
 
 
+OWN = os.path.join(ROOT, "moscheen-eigene.json")
+OWN_ID = re.compile(r"^e\d{1,6}$")
+OWN_KEY = "eigene"
+
+
+def geocode(entry):
+    """Koordinaten zu einer Adresse aus OpenStreetMap-Suchdiensten, oder None."""
+    street, postcode, city = entry.get("s", ""), entry.get("p", ""), entry.get("c", "")
+    country = (entry.get("land") or "DE").lower()
+    if not street or not city:
+        return None
+    structured = urllib.parse.urlencode({
+        "street": street, "city": city, "postalcode": postcode, "countrycodes": country,
+        "format": "jsonv2", "limit": 1,
+    })
+    freeform = urllib.parse.urlencode({"q": f"{street}, {postcode} {city}", "limit": 1})
+    attempts = [
+        ("https://nominatim.openstreetmap.org/search?" + structured, lambda d: (float(d[0]["lat"]), float(d[0]["lon"])) if d else None),
+        ("https://photon.komoot.io/api/?" + freeform, lambda d: tuple(reversed(d["features"][0]["geometry"]["coordinates"])) if d.get("features") else None),
+    ]
+    for url, pick in attempts:
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "de"})
+            with urllib.request.urlopen(request, timeout=30) as response:
+                found = pick(json.loads(response.read().decode("utf-8")))
+            time.sleep(1.5)
+            if found and -90 <= found[0] <= 90 and -180 <= found[1] <= 180:
+                return round(float(found[0]), 5), round(float(found[1]), 5)
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError, KeyError, IndexError, TypeError) as error:
+            log(f"  Adresssuche fehlgeschlagen ({error})")
+    return None
+
+
+def own_places():
+    """Eigene Eintraege lesen, fehlende Koordinaten ergaenzen und in der Datei festhalten."""
+    if not os.path.exists(OWN):
+        return []
+    with open(OWN, encoding="utf-8") as handle:
+        data = json.load(handle)
+    changed = False
+    places = []
+    seen = set()
+    for raw in data.get("orte", []):
+        ident = str(raw.get("i", ""))
+        if not OWN_ID.match(ident) or ident in seen:
+            log(f"  eigener Eintrag ohne gueltige Kennung uebersprungen: {raw.get('n', '')}")
+            continue
+        seen.add(ident)
+        if raw.get("la") is None or raw.get("lo") is None:
+            found = geocode(raw)
+            if not found:
+                log(f"  {ident}: keine Koordinaten zur Adresse gefunden, Eintrag bleibt vorerst aus der Karte")
+                continue
+            raw["la"], raw["lo"] = found
+            changed = True
+            log(f"  {ident}: Koordinaten {found[0]}, {found[1]} aus der Adresse ermittelt")
+        entry = {"i": ident, "la": round(float(raw["la"]), 5), "lo": round(float(raw["lo"]), 5), "n": clean(raw.get("n")), "t": 2 if raw.get("t") == 2 else 1}
+        for key, limit in (("s", 80), ("p", 12), ("c", 60), ("ph", 60), ("w", 200), ("d", 30)):
+            value = clean(str(raw.get(key) or ""), limit)
+            if value:
+                entry[key] = value
+        for key, top in (("f", 1), ("wu", 1), ("wc", 2)):
+            if isinstance(raw.get(key), int) and 0 <= raw[key] <= top:
+                entry[key] = raw[key]
+        places.append(entry)
+    if changed:
+        with open(OWN, "w", encoding="utf-8") as handle:
+            json.dump(data, handle, ensure_ascii=False, indent=2)
+            handle.write("\n")
+    return places
+
+
 def main():
     previous = {}
     if os.path.exists(OUT):
@@ -206,12 +278,21 @@ def main():
         fresh += 1
         time.sleep(5)
 
+    # Eigene Eintraege: gehen vor, ein OSM-Eintrag am selben Ort (bis 50 m) entfaellt
+    own = own_places()
+    if own:
+        for country in list(result):
+            result[country] = [p for p in result[country] if all(metres(p, mine) >= 50 for mine in own)]
+        log(f"Eigene Eintraege: {len(own)}")
+    result[OWN_KEY] = own
+    own_changed = own != previous.get(OWN_KEY, [])
+
     total = sum(len(v) for v in result.values())
     if total == 0:
         log("Keine Daten erhalten, Datei bleibt unveraendert.")
         sys.exit(1 if not previous else 0)
 
-    if fresh == 0:
+    if fresh == 0 and not own_changed:
         log("Kein Land konnte aktualisiert werden, Datei bleibt unveraendert.")
         sys.exit(0)
 

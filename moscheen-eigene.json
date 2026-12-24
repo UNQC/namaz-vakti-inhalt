@@ -1,0 +1,6 @@
+{
+  "hinweis": "Eigene Eintraege fuer die Moschee-Karte, die in OpenStreetMap fehlen. Kennung e1, e2, ... fortlaufend vergeben. Fehlen la/lo, ermittelt der woechentliche Abruf die Koordinaten aus der Adresse und traegt sie hier ein. t: 1 = Moschee, 2 = Gebetsraum. f = Frauenbereich, wu = Waschraum (1 = ja, 0 = nein), wc = Rollstuhl (2 = ja, 1 = teilweise, 0 = nein).",
+  "orte": [
+    {"i": "e1", "n": "DITIB Türkische Islamische Gemeinde Langen e. V.", "t": 1, "s": "Bahnhofsanlage 7", "p": "63225", "c": "Langen", "land": "DE", "ph": "+49 6103 202881"}
+  ]
+}

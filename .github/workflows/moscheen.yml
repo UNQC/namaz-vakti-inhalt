@@ -28,5 +28,5 @@ jobs:
         run: |
           git config user.name "namaz-vakti-bot"
           git config user.email "namaz-vakti-bot@users.noreply.github.com"
-          git add moscheen.json
+          git add moscheen.json moscheen-eigene.json
           git diff --cached --quiet || (git commit -m "Moscheen aktualisiert ($(date -u '+%d.%m.%Y'))" && git pull --rebase origin main && git push)
