@@ -1,33 +1,33 @@
 {
- "date": "2026-12-23",
- "dayOfYear": 357,
- "verse": "“Bu Kur’an, bizim indirdiğimiz mübarek bir Kitap’tır. Şu halde ona uyun ve Allah’a karşı gelmekten sakının ki size merhamet edilsin.”",
- "verseSource": "(En’âm, 6/155)",
- "hadith": "Cemaatle kılınan namaz, tek başına kılınan namazdan yirmi yedi derece daha faziletlidir.”\t(Buharî, “Ezân”, 30; Müslim, “Mesâcid”, 249)\tAllah’ım! Günahlarımızı, yaptığımız haksızlıkları, saçmalıklarımızı, bilerek ve ciddi olarak yaptıklarımızıbağışla, bunların hepsi bizde mevcuttur.\"",
- "hadithSource": "(Hâkim, \"De’avât\",No:1916)",
- "pray": "",
- "praySource": "",
+ "date": "2026-12-24",
+ "dayOfYear": 358,
+ "verse": "\"Ben cinleri ve insanları, ancak bana kulluk etsinler diye yarattım.\"",
+ "verseSource": "(Zâriyat, 51/56)",
+ "hadith": "“Şu üç özellik kimde bulunursa imanın zevkini tadar: Allah ve Rasulünü, herkesten ve her şeyden fazla sevmek, sevdiği kişiyi sırf Allah için sevmek, nasıl ateşe atılmak istemezse, küfre dönüşü de o kadar istememek.”",
+ "hadithSource": "(Buhari, \"Îmân\", 8)",
+ "pray": "\"Allah'ım! Sen borcu giderir, günahı kaldırırsın. Allâhım senin ordun mağlub edilemez, va'dine muhalefet edilemez. Servet sahibine serveti fayda etmez, servet sendendir.\"",
+ "praySource": "(Ebû Dâvûd, \"Edeb\", 98)",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Und dies ist ein Buch, das Wir (als Offenbarung) hinabgesandt haben, ein gesegnetes (Buch). So folgt ihm und seid gottesfürchtig, auf daß ihr Erbarmen finden möget!",
+   "verse": "Und Ich habe die Ginn und die Menschen nur (dazu) erschaffen, damit sie Mir dienen.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Das Gebet in der Gemeinschaft ist um siebenundzwanzig Grade verdienstvoller als das Gebet, das man allein verrichtet.“ (Bukhari, „Adhan“, 30; Muslim, „Masajid“, 249)\t„O Allah! Vergib uns unsere Sünden, unsere Ungerechtigkeiten, unsere Torheiten und all das, was wir wissentlich und ernsthaft begangen haben – all dies ist in uns vorhanden.“",
-   "pray": "",
+   "hadith": "„Wer diese drei Eigenschaften besitzt, wird die Freude des Glaubens erfahren: Allah und Seinen Gesandten mehr zu lieben als alles und jeden anderen; den geliebten Menschen allein um Allahs willen zu lieben; und den Rückfall in den Unglauben ebenso wenig zu wollen, wie man ins Feuer geworfen werden möchte.“",
+   "pray": "„O Gott! Du tilgst die Schulden und vergibst die Sünden. O Gott, Deine Armee ist unbesiegbar, und Deinem Versprechen kann niemand widerstehen. Dem Reichen nützt sein Reichtum nichts, denn der Reichtum kommt von Dir.“",
    "machine": true
   },
   "en": {
-   "verse": "And this is a blessed Book (the Quran) which We have sent down, so follow it and fear Allah (i.e. do not disobey His Orders), that you may receive mercy (i.e. saved from the torment of Hell).",
+   "verse": "And I (Allah) created not the jinns and humans except they should worship Me (Alone).",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Prayer performed in congregation is twenty-seven degrees more virtuous than prayer performed alone.”  (Bukhari, “Adhan”, 30; Muslim, “Masajid”, 249)\t“O Allah! Forgive our sins, the injustices we have committed, our follies, and the things we have done knowingly and seriously; for all of these are present within us.”",
-   "pray": "",
+   "hadith": "“Whoever possesses these three qualities will taste the joy of faith: to love Allah and His Messenger more than anyone or anything else; to love the one they love solely for Allah’s sake; and to dislike turning to disbelief just as much as they would dislike being thrown into the Fire.”",
+   "pray": "\"O Allah! You settle debts and forgive sins. O Allah, Your army cannot be defeated, and Your promise cannot be defied. Wealth is of no benefit to the wealthy; wealth comes from You.\"",
    "machine": true
   },
   "ar": {
-   "verse": "وَهَٰذَا كِتَٰبٌ أَنزَلْنَٰهُ مُبَارَكٌۭ فَٱتَّبِعُوهُ وَٱتَّقُوا۟ لَعَلَّكُمْ تُرْحَمُونَ",
+   "verse": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«الصلاة في الجماعة أفضل بسبعة وعشرين درجة من الصلاة منفرداً.» (البخاري، «الأذان»، 30؛ مسلم، «المساجد»، 249)\t«اللهم اغفر لنا ذنوبنا، وما ارتكبناه من ظلم، وما ارتكبناه من حماقات، وما فعلناه عن علم وبجدية، فكل ذلك موجود فينا.»",
-   "pray": "",
+   "hadith": "«من توفرت فيه هذه الصفات الثلاث، فسيتذوق طعم الإيمان: أن يحب الله ورسوله أكثر من أي شخص أو أي شيء آخر، وأن يحب من يحبه لمجرد الله وحده، وألا يرغب في العودة إلى الكفر بقدر ما لا يرغب في أن يُلقى في النار.»",
+   "pray": "\"يا الله! أنت الذي تسدد الديون وتغفر الذنوب. يا الله، جيشك لا يُهزم، ووعدك لا يُخالف. الثروة لا تنفع صاحبها، فالثروة منك.\"",
    "machine": true
   }
  }
