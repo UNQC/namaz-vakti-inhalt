@@ -46,6 +46,8 @@ PRAYER_ROOM = re.compile(
     r"gebetsraum|gebetsr\u00e4ume|mescid|mescit|musalla|mussalla|prayer room|raum der stille|andachtsraum|bidruimte|gebedsruimte|salle de pri\u00e8re",
     re.IGNORECASE,
 )
+# Namen wie "Mescid-i Aksa Camii" sind Moscheen, auch wenn "Mescid" darin vorkommt
+MOSQUE = re.compile(r"camii|cami\b|moschee|mosque|moskee|mosqu\u00e9e|masjid|d\u017eamija|xhamia", re.IGNORECASE)
 YES = {"yes", "designated", "separate", "only", "true", "1"}
 NO = {"no", "false", "0"}
 
@@ -115,7 +117,10 @@ def place(element):
     if tags.get("disused") == "yes" or tags.get("abandoned") == "yes" or tags.get("construction"):
         return None
     name = clean(tags.get("name") or tags.get("name:de") or tags.get("official_name") or tags.get("name:tr"))
-    room = bool(PRAYER_ROOM.search(name)) or tags.get("place_of_worship") in ("prayer_room", "musalla")
+    # Cemevi (alevitisch) sind keine Moscheen und gehoeren nicht auf diese Karte
+    if "alevi" in (tags.get("denomination") or "").lower() or "cemevi" in name.lower():
+        return None
+    room = (bool(PRAYER_ROOM.search(name)) and not MOSQUE.search(name)) or tags.get("place_of_worship") in ("prayer_room", "musalla")
     street = clean(" ".join(x for x in (tags.get("addr:street"), tags.get("addr:housenumber")) if x), 80)
     entry = {
         "i": element["type"][0] + str(element["id"]),
