@@ -1,4 +1,4 @@
-{"v":1,"updated":"2026-12-24","source":"OpenStreetMap-Mitwirkende, ODbL","map":{"style":"https://tiles.openfreemap.org/styles/liberty","styleDark":"https://tiles.openfreemap.org/styles/dark"},"count":2541,"places":{
+{"v":1,"updated":"2026-12-24","source":"OpenStreetMap-Mitwirkende, ODbL","map":{"style":"https://tiles.openfreemap.org/styles/liberty","styleDark":"https://tiles.openfreemap.org/styles/dark"},"count":2540,"places":{
 "DE":[
 {"i":"n10117299345","la":51.3572,"lo":11.9952,"n":"Moschee Merseburg","t":1,"s":"Dammstraße 4","p":"06217","c":"Merseburg","ph":"+4917626946433","d":"sunni"},
 {"i":"n10130942330","la":49.47775,"lo":8.44775,"n":"Sufizentrum Ludwigshafen","t":1,"w":"http://www.harmonie-der-herzen.de/","d":"sufi"},
@@ -1868,7 +1868,6 @@
 {"i":"n8158635785","la":47.57618,"lo":7.58882,"n":"Arrahma Verein","t":1},
 {"i":"n8528495394","la":47.20982,"lo":7.55667,"n":"Albanisch Islamische Glaubensgemeinschaft Solothurn/Zuchwil","t":1,"s":"Widistrasse 15","p":"4528","c":"Zuchwil","w":"https://biso.ch"},
 {"i":"n8722950548","la":46.94353,"lo":7.40601,"n":"Muslimische Moschee","t":1,"s":"Europaplatz 1","p":"3008","c":"Bern","w":"https://muslimischer-verein.ch"},
-{"i":"n8722950550","la":46.94346,"lo":7.40591,"n":"Dergâh","t":1,"s":"Europaplatz 1","p":"3008","c":"Bern","w":"http://alevitentum.ch","d":"alevi"},
 {"i":"n9048151132","la":46.22673,"lo":7.36551,"n":"Centre culturel islamique","t":1},
 {"i":"n9991532335","la":47.48977,"lo":8.248,"n":"Moschee Gebenstorf","t":1,"d":"sunni"},
 {"i":"w1125162007","la":47.09063,"lo":9.34225,"n":"Islamisch Albanischer Kulturverein Flums","t":1},
