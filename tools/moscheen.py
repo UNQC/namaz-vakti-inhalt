@@ -193,7 +193,7 @@ def geocode(entry):
     })
     freeform = urllib.parse.urlencode({"q": f"{street}, {postcode} {city}", "limit": 1})
     attempts = [
-        ("https://nominatim.openstreetmap.org/search?" + structured, lambda d: (float(d[0]["lat"]), float(d[0]["lon"])) if d else None),
+        ("https://nominatim.openstreetmap.org/search?" + structured, lambda d: (log(f"  Treffer der Adresssuche: {d[0].get('addresstype')} / {d[0].get('type')} / {d[0].get('display_name', '')[:90]}") or (float(d[0]["lat"]), float(d[0]["lon"]))) if d else None),
         ("https://photon.komoot.io/api/?" + freeform, lambda d: tuple(reversed(d["features"][0]["geometry"]["coordinates"])) if d.get("features") else None),
     ]
     for url, pick in attempts:
