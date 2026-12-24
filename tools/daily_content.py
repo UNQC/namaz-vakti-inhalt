@@ -47,7 +47,19 @@ def send(method, path, body=None, token=None):
             raise
         except Exception as err:  # noqa: BLE001
             print(f"Netzwerkfehler: {type(err).__name__}")
+    if already_today():
+        # Der Inhalt von heute liegt schon vor (frueherer Lauf): kein Fehler, nichts zu tun
+        print("Diyanet nicht erreichbar, der Tagesinhalt von heute ist aber schon gespeichert.")
+        sys.exit(0)
     raise SystemExit("Diyanet nicht erreichbar")
+
+
+def already_today() -> bool:
+    try:
+        saved = json.loads((ROOT / "daily.json").read_text("utf-8")).get("date")
+    except (OSError, ValueError):
+        return False
+    return saved == dt.datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
 
 
 QURAN_API = "https://api.alquran.cloud/v1/ayah/{ref}/editions/quran-uthmani,de.bubenheim,en.hilali"
