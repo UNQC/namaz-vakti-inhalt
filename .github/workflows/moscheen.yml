@@ -1,0 +1,32 @@
+name: Moscheen aus OpenStreetMap
+
+on:
+  workflow_dispatch:
+  schedule:
+    # montags 03:17 UTC
+    - cron: "17 3 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: moscheen
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Orte abrufen
+        run: python tools/moscheen.py
+      - name: Speichern
+        run: |
+          git config user.name "namaz-vakti-bot"
+          git config user.email "namaz-vakti-bot@users.noreply.github.com"
+          git add moscheen.json
+          git diff --cached --quiet || (git commit -m "Moscheen aktualisiert ($(date -u '+%d.%m.%Y'))" && git pull --rebase origin main && git push)
