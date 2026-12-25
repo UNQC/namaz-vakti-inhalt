@@ -25,7 +25,7 @@
 <body>
 <main>
 <h1>Datenschutzerklärung Vaktin Nuru</h1>
-<p class="muted">Stand: 10. November 2026 (überarbeitet) · Android-App „Vaktin Nuru“ (de.unqc.vaktinnuru)</p>
+<p class="muted">Stand: 25. Dezember 2026 · Android-App „Vaktin Nuru“ (de.unqc.vaktinnuru)</p>
 <nav><a href="#de">Deutsch</a><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
 
 <section id="de" lang="de">
@@ -34,31 +34,40 @@
 E-Mail: <a href="mailto:apps@unqc.de">apps@unqc.de</a> · Web: <a href="https://unqc.de">unqc.de</a></p>
 
 <h2>2. Grundsatz</h2>
-<p>Vaktin Nuru zeigt Gebetszeiten und religiöse Inhalte an. Die App kommt ohne Benutzerkonto, ohne Werbung und ohne Analyse- oder Tracking-Dienste aus. Es sind keine Bibliotheken von Drittanbietern eingebunden, die Daten senden. Einstellungen, Favoriten, Kaza- und Zikir-Zähler sowie eine selbst gewählte Ezan-Datei bleiben ausschließlich auf deinem Gerät.</p>
+<p>Vaktin Nuru zeigt Gebetszeiten und religiöse Inhalte an. Die App kommt ohne Benutzerkonto, ohne Werbung und ohne Analyse- oder Tracking-Dienste aus. Es sind keine Werbe- oder Analysebibliotheken eingebunden. Für die Moschee-Karte nutzt die App die quelloffene Kartenbibliothek MapLibre, die selbst keine Nutzungsdaten sammelt (siehe Abschnitt 4 c). Einstellungen, Favoriten, Kaza- und Zikir-Zähler sowie eine selbst gewählte Ezan-Datei bleiben ausschließlich auf deinem Gerät.</p>
 
 <h2>3. Standort</h2>
 <p>Wenn du „In meiner Nähe finden“ oder „Mein Standort“ nutzt, fragt die App nach der Standortberechtigung. Den Standort fragt die App nur ab, während sie geöffnet ist, nie im Hintergrund.</p>
 <p>In Deutschland wird der Standort nur auf deinem Gerät verwendet, um die nächste Stadt aus der mitgelieferten Liste zu bestimmen. Außerhalb Deutschlands nutzt die App zusätzlich den Ortungsdienst (Geocoder) deines Android-Systems, um Land, Region und Ort zu deinem Standort zu bestimmen. Diesen Dienst stellt das Betriebssystem bereit, auf den meisten Geräten Google; dafür werden die Koordinaten an diesen Anbieter übermittelt, und es gelten dessen Datenschutzbestimmungen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil du die Funktion selbst auslöst.</p>
 <p>An unseren Server geht nie dein Standort, sondern nur die Kennung der gefundenen Stadt (siehe Abschnitt 4). Die App speichert deinen Standort nicht, sondern nur die gewählte Stadt mit ihren Koordinaten. Du kannst die Stadt jederzeit auch ohne Standort manuell wählen und „Mein Standort“ jederzeit wieder entfernen.</p>
 
+<p>Auf der Moschee-Karte zeigt die App deinen Standort als Punkt und berechnet damit die Entfernungen zu den Moscheen. Das geschieht nur auf deinem Gerät, dein Standort wird dabei nicht übermittelt. Gemerkte Moscheen bleiben ebenfalls auf deinem Gerät.</p>
 <h2>4. Datenabrufe aus dem Internet</h2>
 <h3>a) Gebetszeiten über unseren Server (unqc.de)</h3>
 <p>Für Städte außerhalb Deutschlands und für die jährliche Aktualisierung ruft die App Gebetszeiten über unseren Server unter unqc.de ab. Dabei werden technisch notwendig deine IP-Adresse und die angefragte Stadt-Kennung übermittelt. Zum Schutz vor Missbrauch zählt der Server Anfragen je Stunde in einer Datei, deren Name aus einem Prüfwert von IP-Adresse und Stunde gebildet wird. Diese Zähler werden nach spätestens zwei Stunden gelöscht. Zusätzlich speichert unser Hosting-Anbieter STRATO AG, Berlin, übliche Server-Protokolle. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und funktionsfähigen Dienst). Die Gebetszeiten selbst stammen vom Präsidium für Religionsangelegenheiten der Türkei (Diyanet). An Diyanet werden keine Daten über dich weitergegeben, denn unser Server fragt dort ohne Bezug zu einzelnen Nutzern an.</p>
 <h3>b) Tagesinhalt (Vers, Hadith, Dua)</h3>
 <p>Den täglichen Inhalt lädt die App als Datei von GitHub (raw.githubusercontent.com, GitHub Inc. / Microsoft, USA). Dabei erhält GitHub deine IP-Adresse. Es gelten die Datenschutzbestimmungen von GitHub. Für die Übermittlung in die USA stützt sich GitHub auf das EU-US Data Privacy Framework.</p>
-<h2>5. Benachrichtigungen, Ezan und Wecker</h2>
+<h3>c) Moschee-Karte: Kartenbild von OpenFreeMap</h3>
+<p>Öffnest du die Moschee-Karte, lädt die App das Kartenbild vom Dienst OpenFreeMap (tiles.openfreemap.org), betrieben von Hyperknot Software Kft., Ungarn. Dabei erhält der Dienst technisch notwendig deine IP-Adresse und erfährt, welchen Kartenausschnitt du ansiehst. Nach eigenen Angaben speichert OpenFreeMap in seinen Zugriffsprotokollen keine IP-Adressen; Fehlerprotokolle können die IP-Adresse enthalten und werden nach sieben Tagen gelöscht. Ein Konto, Cookies oder Tracking gibt es dort nicht. Einzelheiten stehen in der <a href="https://openfreemap.org/privacy/">Datenschutzerklärung von OpenFreeMap</a>. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil du die Karte selbst öffnest. Solange du die Moschee-Karte nicht öffnest, findet dieser Abruf nicht statt. Das Kartenmaterial stammt von den Mitwirkenden von OpenStreetMap.</p>
+<h3>d) Moscheen und Gebetsräume</h3>
+<p>Die Liste der Moscheen und Gebetsräume lädt die App als Datei von GitHub, wie den Tagesinhalt unter b). Die Angaben stammen aus OpenStreetMap (© OpenStreetMap-Mitwirkende, Open Database License) und aus eigenen Ergänzungen.</p>
+<h3>e) Andere Apps</h3>
+<p>Über „Route“, „Teilen“, „Anrufen“, „Website“, Instagram und die Bewertung im Play Store wechselst du in andere Apps oder auf andere Seiten. Ab dort gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+<h2>5. Kontakt und Rückmeldungen</h2>
+<p>Über „Wünsche und Ideen“ in den Einstellungen kannst du uns eine Nachricht schreiben. Die App öffnet dafür dein E-Mail-Programm mit einem vorbereiteten Text. Am Ende stehen App-Version, Android-Version und Gerätemodell; diese Zeile kannst du vor dem Senden löschen. Erst wenn du die E-Mail abschickst, erhalten wir deine E-Mail-Adresse und den Inhalt. Wir nutzen beides nur, um dein Anliegen zu bearbeiten, und bewahren die Nachricht nur so lange auf, wie es dafür nötig ist. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen).</p>
+<h2>6. Benachrichtigungen, Ezan und Wecker</h2>
 <p>Für die dauerhafte Benachrichtigung, den Ezan, die Vibration und die Erinnerung vor Ablauf eines Vakits nutzt die App die Android-Berechtigungen für Benachrichtigungen, exakte Wecker, Vordergrunddienste und Vollbild-Hinweise. Dabei werden keine Daten erhoben oder übertragen.</p>
 
-<h2>6. Sicherung durch Android</h2>
+<h2>7. Sicherung durch Android</h2>
 <p>Wenn du die Android-Sicherung aktiviert hast, kann Android die App-Einstellungen in deinem Google-Konto sichern. Das steuerst du in den Einstellungen deines Geräts, wir haben darauf keinen Zugriff.</p>
 
-<h2>7. Deine Rechte</h2>
+<h2>8. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Wende dich dafür an <a href="mailto:apps@unqc.de">apps@unqc.de</a>. Außerdem kannst du dich bei einer Datenschutzaufsichtsbehörde beschweren, zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit, Wiesbaden.</p>
 
-<h2>8. Kinder</h2>
+<h2>9. Kinder</h2>
 <p>Die App richtet sich nicht gezielt an Kinder und erhebt wissentlich keine Daten von Kindern.</p>
 
-<h2>9. Änderungen</h2>
+<h2>10. Änderungen</h2>
 <p>Wir passen diese Erklärung an, wenn sich die App ändert. Es gilt jeweils die hier veröffentlichte Fassung.</p>
 </section>
 
@@ -66,8 +75,9 @@ E-Mail: <a href="mailto:apps@unqc.de">apps@unqc.de</a> · Web: <a href="https://
 <h2>Gizlilik Politikası (Türkçe özet)</h2>
 <p><strong>Sorumlu:</strong> Mehmet Sait Özcan, UniQue Conception, Otto-Hahn-Str. 8, 63225 Langen, Almanya · <a href="mailto:apps@unqc.de">apps@unqc.de</a></p>
 <p>Vaktin Nuru hesap, reklam ve takip/analiz hizmeti kullanmaz. Ayarlar, favoriler, kaza ve zikir sayaçları ile seçtiğin ezan dosyası yalnızca cihazında kalır.</p>
-<p><strong>Konum:</strong> „Yakınımda bul“ ve „Konumum“ özelliklerinde konum yalnızca uygulama açıkken alınır. Almanya'da sadece cihazında en yakın şehri bulmak için kullanılır. Almanya dışında ülke ve yer adını bulmak için Android sisteminin konum servisi (Geocoder, çoğu cihazda Google) kullanılır ve koordinatlar bu servise iletilir. Sunucumuza konumun değil, yalnızca bulunan şehrin numarası gider. Konumun kaydedilmez.</p>
-<p><strong>İnternet:</strong> Yurt dışındaki şehirler ve yıllık güncelleme için namaz vakitleri unqc.de sunucumuz üzerinden alınır. Bu sırada IP adresin ve istenen şehir numarası teknik olarak iletilir. Kötüye kullanıma karşı istek sayısı saatlik olarak, IP adresinden türetilmiş bir değerle tutulur ve en geç iki saat sonra silinir. Barındırma firması STRATO AG olağan sunucu kayıtları tutar. Vakitler Diyanet İşleri Başkanlığı'ndan gelir; Diyanet'e senin hakkında veri aktarılmaz. Günlük içerik GitHub'dan (ABD) yüklenir ve GitHub IP adresini görür.</p>
+<p><strong>Konum:</strong> „Yakınımda bul“ ve „Konumum“ özelliklerinde konum yalnızca uygulama açıkken alınır. Almanya'da sadece cihazında en yakın şehri bulmak için kullanılır. Almanya dışında ülke ve yer adını bulmak için Android sisteminin konum servisi (Geocoder, çoğu cihazda Google) kullanılır ve koordinatlar bu servise iletilir. Sunucumuza konumun değil, yalnızca bulunan şehrin numarası gider. Konumun kaydedilmez. Cami haritasında konumun, yalnızca cihazında, konumunu ve mesafeleri göstermek amacıyla kullanılır.</p>
+<p><strong>İnternet:</strong> Yurt dışındaki şehirler ve yıllık güncelleme için namaz vakitleri unqc.de sunucumuz üzerinden alınır. Bu sırada IP adresin ve istenen şehir numarası teknik olarak iletilir. Kötüye kullanıma karşı istek sayısı saatlik olarak, IP adresinden türetilmiş bir değerle tutulur ve en geç iki saat sonra silinir. Barındırma firması STRATO AG olağan sunucu kayıtları tutar. Vakitler Diyanet İşleri Başkanlığı'ndan gelir; Diyanet'e senin hakkında veri aktarılmaz. Günlük içerik GitHub'dan (ABD) yüklenir ve GitHub IP adresini görür. Cami haritasındaki harita görüntüsü OpenFreeMap’ten (Hyperknot Software Kft., Macaristan) alınır. Bu hizmet IP adresini alır ve hangi harita bölümünü görüntülediğini öğrenir. Camilerin listesi GitHub’dan yüklenir ve OpenStreetMap’ten alınmıştır.</p>
+<p><strong>İletişim:</strong> „İstekler ve fikirler“ formu e-posta programını açar. Ancak e-postayı gönderdiğinde e-posta adresini ve mesajını alırız.</p>
 <p><strong>Haklar:</strong> AB Genel Veri Koruma Tüzüğü (GDPR) kapsamındaki bilgi alma, düzeltme, silme, kısıtlama, taşıma ve itiraz hakların için <a href="mailto:apps@unqc.de">apps@unqc.de</a> adresine yazabilirsin. Bağlayıcı olan Almanca metindir.</p>
 </section>
 
@@ -75,8 +85,9 @@ E-Mail: <a href="mailto:apps@unqc.de">apps@unqc.de</a> · Web: <a href="https://
 <h2>Privacy Policy (English summary)</h2>
 <p><strong>Controller:</strong> Mehmet Sait Özcan, UniQue Conception, Otto-Hahn-Str. 8, 63225 Langen, Germany · <a href="mailto:apps@unqc.de">apps@unqc.de</a></p>
 <p>Vaktin Nuru has no user account, no ads and no analytics or tracking. Settings, favourites, qada and dhikr counters and any adhan file you choose stay on your device only.</p>
-<p><strong>Location:</strong> For “Find nearby” and “My location” the app reads your location only while it is open. In Germany it is used on your device only to find the nearest city. Outside Germany the app also uses your Android system’s geocoding service (Google on most devices) to find country and place name, which means the coordinates are sent to that service. Our server never receives your location, only the ID of the city found. Your location is not stored.</p>
-<p><strong>Internet:</strong> Prayer times for cities outside Germany and yearly updates are fetched through our server at unqc.de, which technically receives your IP address and the requested city ID. To prevent abuse, requests are counted per hour under a value derived from the IP address; these counters are deleted after two hours at the latest. Our host STRATO AG keeps standard server logs. Prayer times come from the Presidency of Religious Affairs of Türkiye (Diyanet); no data about you is passed to Diyanet. The daily content is loaded from GitHub (USA), which receives your IP address.</p>
+<p><strong>Location:</strong> For “Find nearby” and “My location” the app reads your location only while it is open. In Germany it is used on your device only to find the nearest city. Outside Germany the app also uses your Android system’s geocoding service (Google on most devices) to find country and place name, which means the coordinates are sent to that service. Our server never receives your location, only the ID of the city found. Your location is not stored. On the mosque map, your location is only used on your device to display your position and the distances.</p>
+<p><strong>Internet:</strong> Prayer times for cities outside Germany and yearly updates are fetched through our server at unqc.de, which technically receives your IP address and the requested city ID. To prevent abuse, requests are counted per hour under a value derived from the IP address; these counters are deleted after two hours at the latest. Our host STRATO AG keeps standard server logs. Prayer times come from the Presidency of Religious Affairs of Türkiye (Diyanet); no data about you is passed to Diyanet. The daily content is loaded from GitHub (USA), which receives your IP address. The map image on the mosque map comes from OpenFreeMap (Hyperknot Software Kft., Hungary). The service receives your IP address and can see which section of the map you are viewing. The list of mosques is loaded from GitHub and originates from OpenStreetMap.</p>
+<p><strong>Contact:</strong> The “Wishes and ideas” form opens your email programme. We will only receive your email address and your message once you have sent the email.</p>
 <p><strong>Your rights:</strong> Under the GDPR you may request access, rectification, erasure, restriction, portability and object to processing by writing to <a href="mailto:apps@unqc.de">apps@unqc.de</a>. The German version is binding.</p>
 </section>
 </main>
