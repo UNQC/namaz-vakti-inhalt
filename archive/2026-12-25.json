@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-25",
+ "dayOfYear": 359,
+ "verse": "\"Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.\"",
+ "verseSource": "(Zuhrûf, 43/62)",
+ "hadith": "“Şüpheli şeyleri bırak, şüphe vermeyen şeylere yönel. Zira doğruluk, gönle huzur, yalan ise kuşku verir.” ",
+ "hadithSource": "(Tirmizî, “Kıyâmet”, 60)",
+ "pray": "\"Bedenime afiyet veren, ruhumu bana iade eden ve bana kendisini zikretme imkânı veren Allah’a hamd olsun”",
+ "praySource": " (Tirmizî, \"Daavât\", 20)",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Und der Satan soll euch ja nicht abhalten. Gewiß, er ist euch ein deutlicher Feind.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Lass das Zweifelswürdige hinter dir und wende dich dem zu, was keinen Zweifel aufkommen lässt. Denn die Wahrheit schenkt dem Herzen Frieden, die Lüge hingegen weckt Zweifel.“",
+   "pray": "„Gelobt sei Allah, der meinem Körper Wohlergehen schenkt, mir meine Seele zurückgibt und mir die Möglichkeit gibt, an Ihn zu denken.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "And let not Shaitan (Satan) hinder you (from the right religion, i.e. Islamic Monotheism), Verily, he (Satan) to you is a plain enemy.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“Leave aside things that arouse suspicion, and turn to those that do not. For truth brings peace to the heart, whilst falsehood breeds doubt.”",
+   "pray": "\"Praise be to Allah, who grants my body well-being, restores my soul to me, and grants me the opportunity to remember Him.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "وَلَا يَصُدَّنَّكُمُ ٱلشَّيْطَٰنُ ۖ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«تخلَّ عن الأمور المشكوك فيها، واتجه إلى الأمور التي لا تثير الشك. فالصدق يبعث الطمأنينة في القلب، أما الكذب فيبعث الشك.»",
+   "pray": "\"الحمد لله الذي يمنح جسدي الصحة، ويعيد إليّ روحي، ويمنحني الفرصة لذكره\"",
+   "machine": true
+  }
+ }
+}

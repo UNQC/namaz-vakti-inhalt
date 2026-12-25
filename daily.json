@@ -1,33 +1,33 @@
 {
- "date": "2026-12-24",
- "dayOfYear": 358,
- "verse": "\"Ben cinleri ve insanları, ancak bana kulluk etsinler diye yarattım.\"",
- "verseSource": "(Zâriyat, 51/56)",
- "hadith": "“Şu üç özellik kimde bulunursa imanın zevkini tadar: Allah ve Rasulünü, herkesten ve her şeyden fazla sevmek, sevdiği kişiyi sırf Allah için sevmek, nasıl ateşe atılmak istemezse, küfre dönüşü de o kadar istememek.”",
- "hadithSource": "(Buhari, \"Îmân\", 8)",
- "pray": "\"Allah'ım! Sen borcu giderir, günahı kaldırırsın. Allâhım senin ordun mağlub edilemez, va'dine muhalefet edilemez. Servet sahibine serveti fayda etmez, servet sendendir.\"",
- "praySource": "(Ebû Dâvûd, \"Edeb\", 98)",
+ "date": "2026-12-25",
+ "dayOfYear": 359,
+ "verse": "\"Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.\"",
+ "verseSource": "(Zuhrûf, 43/62)",
+ "hadith": "“Şüpheli şeyleri bırak, şüphe vermeyen şeylere yönel. Zira doğruluk, gönle huzur, yalan ise kuşku verir.” ",
+ "hadithSource": "(Tirmizî, “Kıyâmet”, 60)",
+ "pray": "\"Bedenime afiyet veren, ruhumu bana iade eden ve bana kendisini zikretme imkânı veren Allah’a hamd olsun”",
+ "praySource": " (Tirmizî, \"Daavât\", 20)",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Und Ich habe die Ginn und die Menschen nur (dazu) erschaffen, damit sie Mir dienen.",
+   "verse": "Und der Satan soll euch ja nicht abhalten. Gewiß, er ist euch ein deutlicher Feind.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Wer diese drei Eigenschaften besitzt, wird die Freude des Glaubens erfahren: Allah und Seinen Gesandten mehr zu lieben als alles und jeden anderen; den geliebten Menschen allein um Allahs willen zu lieben; und den Rückfall in den Unglauben ebenso wenig zu wollen, wie man ins Feuer geworfen werden möchte.“",
-   "pray": "„O Gott! Du tilgst die Schulden und vergibst die Sünden. O Gott, Deine Armee ist unbesiegbar, und Deinem Versprechen kann niemand widerstehen. Dem Reichen nützt sein Reichtum nichts, denn der Reichtum kommt von Dir.“",
+   "hadith": "„Lass das Zweifelswürdige hinter dir und wende dich dem zu, was keinen Zweifel aufkommen lässt. Denn die Wahrheit schenkt dem Herzen Frieden, die Lüge hingegen weckt Zweifel.“",
+   "pray": "„Gelobt sei Allah, der meinem Körper Wohlergehen schenkt, mir meine Seele zurückgibt und mir die Möglichkeit gibt, an Ihn zu denken.“",
    "machine": true
   },
   "en": {
-   "verse": "And I (Allah) created not the jinns and humans except they should worship Me (Alone).",
+   "verse": "And let not Shaitan (Satan) hinder you (from the right religion, i.e. Islamic Monotheism), Verily, he (Satan) to you is a plain enemy.",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Whoever possesses these three qualities will taste the joy of faith: to love Allah and His Messenger more than anyone or anything else; to love the one they love solely for Allah’s sake; and to dislike turning to disbelief just as much as they would dislike being thrown into the Fire.”",
-   "pray": "\"O Allah! You settle debts and forgive sins. O Allah, Your army cannot be defeated, and Your promise cannot be defied. Wealth is of no benefit to the wealthy; wealth comes from You.\"",
+   "hadith": "“Leave aside things that arouse suspicion, and turn to those that do not. For truth brings peace to the heart, whilst falsehood breeds doubt.”",
+   "pray": "\"Praise be to Allah, who grants my body well-being, restores my soul to me, and grants me the opportunity to remember Him.\"",
    "machine": true
   },
   "ar": {
-   "verse": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+   "verse": "وَلَا يَصُدَّنَّكُمُ ٱلشَّيْطَٰنُ ۖ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«من توفرت فيه هذه الصفات الثلاث، فسيتذوق طعم الإيمان: أن يحب الله ورسوله أكثر من أي شخص أو أي شيء آخر، وأن يحب من يحبه لمجرد الله وحده، وألا يرغب في العودة إلى الكفر بقدر ما لا يرغب في أن يُلقى في النار.»",
-   "pray": "\"يا الله! أنت الذي تسدد الديون وتغفر الذنوب. يا الله، جيشك لا يُهزم، ووعدك لا يُخالف. الثروة لا تنفع صاحبها، فالثروة منك.\"",
+   "hadith": "«تخلَّ عن الأمور المشكوك فيها، واتجه إلى الأمور التي لا تثير الشك. فالصدق يبعث الطمأنينة في القلب، أما الكذب فيبعث الشك.»",
+   "pray": "\"الحمد لله الذي يمنح جسدي الصحة، ويعيد إليّ روحي، ويمنحني الفرصة لذكره\"",
    "machine": true
   }
  }
