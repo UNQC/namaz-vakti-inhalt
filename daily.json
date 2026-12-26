@@ -1,33 +1,33 @@
 {
- "date": "2026-12-25",
- "dayOfYear": 359,
- "verse": "\"Sakın şeytan sizi yoldan çevirmesin. Çünkü o size apaçık bir düşmandır.\"",
- "verseSource": "(Zuhrûf, 43/62)",
- "hadith": "“Şüpheli şeyleri bırak, şüphe vermeyen şeylere yönel. Zira doğruluk, gönle huzur, yalan ise kuşku verir.” ",
- "hadithSource": "(Tirmizî, “Kıyâmet”, 60)",
- "pray": "\"Bedenime afiyet veren, ruhumu bana iade eden ve bana kendisini zikretme imkânı veren Allah’a hamd olsun”",
- "praySource": " (Tirmizî, \"Daavât\", 20)",
+ "date": "2026-12-26",
+ "dayOfYear": 360,
+ "verse": "\"...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.\"",
+ "verseSource": "(Zümer, 39/10)",
+ "hadith": "“Şüphesiz, sizin kanlarınız ve mallarınız; bu gününüzün, bu ayınızın ve bu beldenizin haram olduğu gibi birbirinize haramdır.\"",
+ "hadithSource": "(Buhârî, \"İlim\", 37; \"Hacc\", 132)",
+ "pray": "\"Gönlümüzü nazargahın kıl Rabbbimiz! Gönlümüzü kıbleden ayırma! Gönlümüzü Kabe'den ayırma!\"",
+ "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Und der Satan soll euch ja nicht abhalten. Gewiß, er ist euch ein deutlicher Feind.",
+   "verse": "Sag: O meine Diener, die ihr gläubig seid, fürchtet euren Herrn. Für diejenigen, die Gutes tun, gibt es hier im Diesseits Gutes. Und Allahs Erde ist weit. Gewiß, den Standhaften wird ihr Lohn ohne Berechnung in vollem Maß zukommen.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Lass das Zweifelswürdige beiseite und wende dich dem zu, was keinen Zweifel aufkommen lässt. Denn die Wahrheit schenkt dem Herzen Frieden, die Lüge hingegen weckt Zweifel.“",
-   "pray": "„Gelobt sei Allah, der meinem Körper Wohlergehen schenkt, mir meine Seele zurückgibt und mir die Möglichkeit gibt, an Ihn zu denken.“",
+   "hadith": "„Zweifellos sind euer Blut und euer Eigentum einander ebenso verboten wie dieser Tag, dieser Monat und diese Stadt.“",
+   "pray": "„Mache unsere Herzen zu einem Ort der Anbetung, unser Herr! Lass unsere Herzen nicht von der Gebetsrichtung abweichen! Lass unsere Herzen nicht von der Kaaba abweichen!“",
    "machine": true
   },
   "en": {
-   "verse": "And let not Shaitan (Satan) hinder you (from the right religion, i.e. Islamic Monotheism), Verily, he (Satan) to you is a plain enemy.",
+   "verse": "Say (O Muhammad SAW): \"O My slaves who believe (in the Oneness of Allah Islamic Monotheism), be afraid of your Lord (Allah) and keep your duty to Him. Good is (the reward) for those who do good in this world, and Allah's earth is spacious (so if you cannot worship Allah at a place, then go to another)! Only those who are patient shall receive their rewards in full, without reckoning.\"",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Leave aside things that arouse suspicion, and turn to those that do not. For truth brings peace to the heart, whilst falsehood breeds doubt.”",
-   "pray": "\"Praise be to Allah, who grants my body well-being, restores my soul to me, and grants me the opportunity to remember Him.\"",
+   "hadith": "“Undoubtedly, your blood and your property are as forbidden to one another as this day of yours, this month of yours and this land of yours are.”",
+   "pray": "\"O our Lord, make our hearts a place of devotion! Do not turn our hearts away from the Qibla! Do not turn our hearts away from the Ka’bah!\"",
    "machine": true
   },
   "ar": {
-   "verse": "وَلَا يَصُدَّنَّكُمُ ٱلشَّيْطَٰنُ ۖ إِنَّهُۥ لَكُمْ عَدُوٌّۭ مُّبِينٌۭ",
+   "verse": "قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ ۚ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌۭ ۗ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ ۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍۢ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«تخلَّ عن الأمور المشكوك فيها، واتجه إلى الأمور التي لا تثير الشك. فالصدق يبعث الطمأنينة في القلب، أما الكذب فيبعث الشك.»",
-   "pray": "\"الحمد لله الذي يمنح جسدي الصحة، ويعيد إليّ روحي، ويمنحني الفرصة لذكره\"",
+   "hadith": "«لا شك أن دماءكم وأموالكم حرام بعضكم على بعض، تمامًا كما أن هذا اليوم وهذا الشهر وهذه المدينة حرام عليكم.»",
+   "pray": "\"يا ربنا، اجعل قلوبنا مكانًا لتوجّه أنظارك! لا تفصل قلوبنا عن القبلة! لا تفصل قلوبنا عن الكعبة!\"",
    "machine": true
   }
  }
