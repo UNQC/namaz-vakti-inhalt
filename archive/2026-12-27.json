@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-27",
+ "dayOfYear": 361,
+ "verse": "“(Ey Muhammed!) Biz sana Kitab’ı hakikatin ta kendisi olarak indirdik. Öyle ise sen de ihlâslı bir şekilde sadece Allah’a kulluk et.” ",
+ "verseSource": "(Zümer, 39/2)",
+ "hadith": "“Üç şey kimde bulunursa, Allah onu himayesine alır ve Cennetine koyar. Bunlar: Zayıflara yumuşak davranmak, ana-babaya şefkatli olmak ve emri altında çalışanlara iyilik etmektir.”",
+ "hadithSource": "(Tirmizî, \"Kıyame\", 48)",
+ "pray": "\"Ey rızıklara kefil olan Rabbimiz, işlerimizi kolaylaştır ve bereketli kıl. Helalinden kazanabilmeyi ve kazancımızı paylaşabilmeyi nasip eyle.\"",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Wir haben das Buch mit der Wahrheit zu dir hinabgesandt. So diene Allah und sei Ihm gegenüber aufrichtig in der Religion.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Wer drei Dinge besitzt, den nimmt Allah unter seinen Schutz und führt ihn ins Paradies. Diese sind: Sanftmut gegenüber den Schwachen, Güte gegenüber den Eltern und Freundlichkeit gegenüber den Untergebenen.“",
+   "pray": "„O unser Herr, der Du für unseren Lebensunterhalt sorgst, mache unsere Angelegenheiten leicht und segne sie. Gewähre uns, unseren Lebensunterhalt auf rechtmäßige Weise zu verdienen und unseren Verdienst zu teilen.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Verily, We have sent down the Book to you (O Muhammad SAW) in truth: So worship Allah (Alone) by doing religious deeds sincerely for Allah's sake only, (and not to show-off, and not to set up rivals with Him in worship).",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“Whoever possesses these three qualities, Allah will take them under His protection and admit them to His Paradise. These are: treating the weak with gentleness, showing compassion to one’s parents, and doing good to those under one’s care.”",
+   "pray": "\"O our Lord, who provides for us, make our affairs easy and blessed. Grant us the means to earn a halal livelihood and to share our earnings.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "إِنَّآ أَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ فَٱعْبُدِ ٱللَّهَ مُخْلِصًۭا لَّهُ ٱلدِّينَ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«من توفرت فيه ثلاث صفات، فإن الله يحميه ويدخله الجنة. وهذه الصفات هي: اللطف مع الضعفاء، والرحمة بالوالدين، وإحسان مع من يعملون تحت إمرته.»",
+   "pray": "\"يا ربنا، يا ضامن الرزق، اجعل أمورنا سهلة ومباركة. اجعل لنا أن نكسب من الحلال وأن نتشارك في رزقنا.\"",
+   "machine": true
+  }
+ }
+}

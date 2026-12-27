@@ -1,33 +1,33 @@
 {
- "date": "2026-12-26",
- "dayOfYear": 360,
- "verse": "\"...Ey iman eden kullarım! Rabbinize karşı gelmekten sakının. Bu dünyada iyilik yapanlar için (ahirette) bir iyilik vardır. Allah'ın yeryüzü geniştir. Sabredenlere mükafatları elbette hesapsız olarak verilir.\"",
- "verseSource": "(Zümer, 39/10)",
- "hadith": "“Şüphesiz, sizin kanlarınız ve mallarınız; bu gününüzün, bu ayınızın ve bu beldenizin haram olduğu gibi birbirinize haramdır.\"",
- "hadithSource": "(Buhârî, \"İlim\", 37; \"Hacc\", 132)",
- "pray": "\"Gönlümüzü nazargahın kıl Rabbbimiz! Gönlümüzü kıbleden ayırma! Gönlümüzü Kabe'den ayırma!\"",
+ "date": "2026-12-27",
+ "dayOfYear": 361,
+ "verse": "“(Ey Muhammed!) Biz sana Kitab’ı hakikatin ta kendisi olarak indirdik. Öyle ise sen de ihlâslı bir şekilde sadece Allah’a kulluk et.” ",
+ "verseSource": "(Zümer, 39/2)",
+ "hadith": "“Üç şey kimde bulunursa, Allah onu himayesine alır ve Cennetine koyar. Bunlar: Zayıflara yumuşak davranmak, ana-babaya şefkatli olmak ve emri altında çalışanlara iyilik etmektir.”",
+ "hadithSource": "(Tirmizî, \"Kıyame\", 48)",
+ "pray": "\"Ey rızıklara kefil olan Rabbimiz, işlerimizi kolaylaştır ve bereketli kıl. Helalinden kazanabilmeyi ve kazancımızı paylaşabilmeyi nasip eyle.\"",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Sag: O meine Diener, die ihr gläubig seid, fürchtet euren Herrn. Für diejenigen, die Gutes tun, gibt es hier im Diesseits Gutes. Und Allahs Erde ist weit. Gewiß, den Standhaften wird ihr Lohn ohne Berechnung in vollem Maß zukommen.",
+   "verse": "Wir haben das Buch mit der Wahrheit zu dir hinabgesandt. So diene Allah und sei Ihm gegenüber aufrichtig in der Religion.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Zweifellos sind euer Blut und euer Eigentum einander ebenso verboten wie dieser Tag, dieser Monat und diese Stadt.“",
-   "pray": "„Mache unsere Herzen zu einem Ort der Anbetung, unser Herr! Lass unsere Herzen nicht von der Gebetsrichtung abweichen! Lass unsere Herzen nicht von der Kaaba abweichen!“",
+   "hadith": "„Wer drei Dinge besitzt, den nimmt Allah unter seinen Schutz und führt ihn ins Paradies. Diese sind: Sanftmut gegenüber den Schwachen, Güte gegenüber den Eltern und Freundlichkeit gegenüber den Untergebenen.“",
+   "pray": "„O unser Herr, der Du für unseren Lebensunterhalt sorgst, mache unsere Angelegenheiten leicht und segne sie. Gewähre uns, unseren Lebensunterhalt auf rechtmäßige Weise zu verdienen und unseren Verdienst zu teilen.“",
    "machine": true
   },
   "en": {
-   "verse": "Say (O Muhammad SAW): \"O My slaves who believe (in the Oneness of Allah Islamic Monotheism), be afraid of your Lord (Allah) and keep your duty to Him. Good is (the reward) for those who do good in this world, and Allah's earth is spacious (so if you cannot worship Allah at a place, then go to another)! Only those who are patient shall receive their rewards in full, without reckoning.\"",
+   "verse": "Verily, We have sent down the Book to you (O Muhammad SAW) in truth: So worship Allah (Alone) by doing religious deeds sincerely for Allah's sake only, (and not to show-off, and not to set up rivals with Him in worship).",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Undoubtedly, your blood and your property are as forbidden to one another as this day of yours, this month of yours and this town of yours are.”",
-   "pray": "\"O our Lord, make our hearts a place of devotion! Do not turn our hearts away from the Qibla! Do not turn our hearts away from the Ka’bah!\"",
+   "hadith": "“Whoever possesses these three qualities, Allah will take them under His protection and admit them to His Paradise. These are: treating the weak with gentleness, showing compassion to one’s parents, and doing good to those under one’s care.”",
+   "pray": "\"O our Lord, who provides for us, make our affairs easy and blessed. Grant us the means to earn a halal livelihood and to share our earnings.\"",
    "machine": true
   },
   "ar": {
-   "verse": "قُلْ يَٰعِبَادِ ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ رَبَّكُمْ ۚ لِلَّذِينَ أَحْسَنُوا۟ فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةٌۭ ۗ وَأَرْضُ ٱللَّهِ وَٰسِعَةٌ ۗ إِنَّمَا يُوَفَّى ٱلصَّٰبِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍۢ",
+   "verse": "إِنَّآ أَنزَلْنَآ إِلَيْكَ ٱلْكِتَٰبَ بِٱلْحَقِّ فَٱعْبُدِ ٱللَّهَ مُخْلِصًۭا لَّهُ ٱلدِّينَ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«إن دماءكم وأموالكم، كما أن هذا اليوم وهذا الشهر وهذه المدينة محرمة، فهي محرمة عليكم بعضكم على بعض.»",
-   "pray": "\"يا ربنا، اجعل قلوبنا مكانًا لتوجيه الأنظار! لا تبعد قلوبنا عن القبلة! لا تبعد قلوبنا عن الكعبة!\"",
+   "hadith": "«من توفرت فيه ثلاث صفات، فإن الله يحميه ويدخله الجنة. وهذه الصفات هي: اللطف مع الضعفاء، والرحمة بالوالدين، وإحسان مع من يعملون تحت إمرته.»",
+   "pray": "\"يا ربنا، يا ضامن الرزق، اجعل أمورنا سهلة ومباركة. اجعل لنا أن نكسب من الحلال وأن نتشارك في رزقنا.\"",
    "machine": true
   }
  }
