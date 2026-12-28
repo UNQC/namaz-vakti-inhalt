@@ -1,4 +1,4 @@
-{"v":1,"updated":"2026-12-24","source":"OpenStreetMap-Mitwirkende, ODbL","map":{"style":"https://tiles.openfreemap.org/styles/liberty","styleDark":"https://tiles.openfreemap.org/styles/dark"},"count":2523,"places":{
+{"v":1,"updated":"2026-12-28","source":"OpenStreetMap-Mitwirkende, ODbL","map":{"style":"https://tiles.openfreemap.org/styles/liberty","styleDark":"https://tiles.openfreemap.org/styles/dark"},"count":2524,"places":{
 "DE":[
 {"i":"n10117299345","la":51.3572,"lo":11.9952,"n":"Moschee Merseburg","t":1,"s":"Dammstraße 4","p":"06217","c":"Merseburg","ph":"+4917626946433","d":"sunni"},
 {"i":"n10130942330","la":49.47775,"lo":8.44775,"n":"Sufizentrum Ludwigshafen","t":1,"w":"http://www.harmonie-der-herzen.de/","d":"sufi"},
@@ -147,6 +147,7 @@
 {"i":"n14492718909","la":48.13495,"lo":11.65662,"n":"Moschee der Zukunft","t":1,"s":"Am Moosfeld 3","p":"81829","c":"München","ph":"+49 176 23125058","w":"https://www.vereinderzukunft.de"},
 {"i":"n14495554729","la":51.4305,"lo":6.75468,"n":"Almogamma Moschee","t":1,"s":"Juliusstraße 10 - 14","p":"47053","c":"Duisburg","ph":"+49 203 41829199","w":"https://www.almogamma.de/","d":"sunni"},
 {"i":"n14511566117","la":52.44858,"lo":13.38454,"n":"Islamische Gemeinde Mariendorf e.V.","t":1},
+{"i":"n14524209902","la":49.79851,"lo":9.9081,"n":"Mevlana Camii Moschee","t":1,"s":"Benzstraße 14","p":"97082","ph":"+49 173 5865343","w":"https://igmg-wuerzburg.de/"},
 {"i":"n1538718064","la":49.43305,"lo":11.07491,"n":"Eyüp Sultan Moschee","t":1,"s":"Kurfürstenstraße 16","p":"90459","c":"Nürnberg","wc":2},
 {"i":"n1543833264","la":51.32186,"lo":9.49207,"n":"","t":1},
 {"i":"n1562668263","la":51.21262,"lo":6.81514,"n":"Masjid Ar-Rahman","t":1,"s":"Ronsdorfer Straße 145","p":"40233","c":"Düsseldorf","w":"http://arrahman.de/"},
@@ -263,7 +264,7 @@
 {"i":"n2992022503","la":52.279,"lo":10.5084,"n":"IGMG Ortsverein Braunschweig e.V.","t":1,"s":"Varrentrappstraße 21","p":"38114","c":"Braunschweig","d":"sunni"},
 {"i":"n3007969707","la":50.00699,"lo":8.7928,"n":"Tawhid Moschee","t":1},
 {"i":"n300819357","la":48.56031,"lo":13.42257,"n":"Islamisches Zentrum Passau","t":1,"w":"http://islamisches-zentrum-passau.com/"},
-{"i":"n301454885","la":49.79909,"lo":9.9638,"n":"Merkez Camii Moschee","t":1,"s":"Äußere Aumühlstraße 11","p":"97076","c":"Würzburg"},
+{"i":"n301454885","la":49.79909,"lo":9.9638,"n":"DITIB-Moschee","t":1,"s":"Äußere Aumühlstraße 11","p":"97076","c":"Würzburg","ph":"+49 931 56623","w":"https://ditib-wuerzburg.de/"},
 {"i":"n3038356649","la":52.27922,"lo":10.52453,"n":"Merkez Camii","t":1,"ph":"+49 531 2338706","w":"http://www.ditib-braunschweig.de/"},
 {"i":"n3038362971","la":52.25994,"lo":10.52221,"n":"Braunschweig Moschee","t":1,"ph":"+49 531 4739505"},
 {"i":"n3038363131","la":52.23826,"lo":10.47799,"n":"Bosnische Moschee","t":1},
@@ -392,7 +393,7 @@
 {"i":"n3820352390","la":51.33641,"lo":7.04717,"n":"Yeni Cami","t":1,"ph":"+49 2051 250634"},
 {"i":"n3821448289","la":49.02033,"lo":12.10025,"n":"DÎTÎB Regensburg – islamische Gemeinde e.V","t":1,"s":"Lindnergasse 5","p":"93047","c":"Regensburg","d":"sunni"},
 {"i":"n3821471331","la":51.21191,"lo":6.81157,"n":"El-Muhaxhirin-Moschee - Albanisches Kulturzentrum e.V.","t":1,"s":"Mindener Straße 109","p":"40227","c":"Düsseldorf"},
-{"i":"n3834064759","la":52.51605,"lo":13.29427,"n":"Osman Gazi Camii","t":1,"s":"Nehringstraße 27","p":"14059","c":"Berlin","d":"sunni"},
+{"i":"n3834064759","la":52.51606,"lo":13.29417,"n":"Osman Gazi Camii","t":1,"s":"Nehringstraße 27","p":"14059","c":"Berlin","d":"sunni"},
 {"i":"n3836270993","la":53.33138,"lo":9.88237,"n":"Arrahm moschee - Islamische Gemeinde Buchholz e.V.","t":1,"s":"Hamburger Straße 14a","p":"21244","c":"Buchholz in der Nordheide"},
 {"i":"n3837117921","la":53.58749,"lo":10.06393,"n":"Nasr-ul-Faida-Moschee","t":1},
 {"i":"n3863173089","la":47.86642,"lo":12.11307,"n":"Šejhul Ekber Moschee","t":1,"s":"Burgfriedstraße 55","p":"83024","c":"Rosenheim","w":"http://ibkv.net"},
@@ -429,7 +430,7 @@
 {"i":"n4100040270","la":53.57498,"lo":10.08376,"n":"Belal-Moschee","t":1,"s":"Efftingestraße 19","p":"22041","c":"Hamburg","w":"https://belal-moschee.de/","d":"shia","wc":2},
 {"i":"n410829903","la":53.07975,"lo":8.81583,"n":"Rahma Moschee","t":1,"wc":0},
 {"i":"n4133884838","la":48.7677,"lo":9.17345,"n":"AL UMMA","t":1,"d":"sunni"},
-{"i":"n4139472262","la":52.55412,"lo":13.38556,"n":"Akşemseddin Camii","t":1,"s":"Bellermannstraße 90","p":"13357","c":"Berlin"},
+{"i":"n4139472262","la":52.55412,"lo":13.38556,"n":"Akşemseddin Camii","t":1,"s":"Bellermannstraße 90","p":"13357","c":"Berlin","wc":0},
 {"i":"n417635231","la":50.92458,"lo":6.19955,"n":"Hos Geldiniz","t":1,"s":"Wolfsgasse 43","p":"52499","c":"Baesweiler","wc":2},
 {"i":"n4182856183","la":50.3641,"lo":8.73492,"n":"Türkisch-Islamische Union","t":1,"ph":"+49 6032 935784","w":"https://www.ditib.de/"},
 {"i":"n4198192229","la":48.90493,"lo":9.08292,"n":"Ahi-Evran-Moschee","t":1,"s":"Ostergasse 24","p":"71706","c":"Markgröningen","d":"sunni"},
