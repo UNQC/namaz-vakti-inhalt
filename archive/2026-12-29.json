@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-29",
+ "dayOfYear": 363,
+ "verse": "\"...Hiç bilenlerle bilmeyenler bir olur mu?..\" ",
+ "verseSource": "(Zümer, 39/9)",
+ "hadith": "“Ümmetimden gerçek müflis, kıyamet günü namazla, oruçla, zekâtla gelir. Şuna sövmüş, buna iftira etmiş, bunun malını yemiş, şunun kanını dökmüş, bunu dövmüş, buna şu iyiliğinden, şuna şu iyiliğinden verilir. Eğer iyilikleri yetmeden tükenirse, borçlu oldu",
+ "hadithSource": "(Müslim, “Birr”, 59)",
+ "pray": "\"Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.\" ",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Ist etwa einer, der sich zu (verschiedenen) Stunden der Nacht in demütiger Andacht befindet, (ob er) sich niederwirft oder aufrecht steht, der sich vor dem Jenseits vorsieht und auf seines Herrn Barmherzigkeit hofft ...? - Sag: Sind etwa dieje nigen, die wissen, und diejenigen, die nicht wissen, gleich? Doch bedenken nur diejenigen, die Verstand besitzen.",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Der wahrhaft Bankrotte aus meiner Umma kommt am Tag des Jüngsten Gerichts mit Gebet, Fasten und Zakat. Er hat diesen beschimpft, jenen verleumdet, dessen Vermögen verschlungen, dessen Blut vergossen, diesen geschlagen; ihm wird von dieser guten Tat und jenem von jener guten Tat zugerechnet. Wenn seine guten Taten nicht ausreichen, ist er verschuldet.“",
+   "pray": "„Mache uns, o Gott, zu denen, die zu Recht, Wahrheit, Gerechtigkeit, Moral und Tugend aufrufen, die das Recht verkünden, die die Wahrheit verbreiten, die die Gerechtigkeit preisen und die Liebe verbreiten.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Is one who is obedient to Allah, prostrating himself or standing (in prayer) during the hours of the night, fearing the Hereafter and hoping for the Mercy of his Lord (like one who disbelieves)? Say: \"Are those who know equal to those who know not?\" It is only men of understanding who will remember (i.e. get a lesson from Allah's Signs and Verses).",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“The truly bankrupt among my ummah is the one who, on the Day of Judgement, comes with prayer, fasting and zakat. He has reviled this one, slandered that one, consumed this one’s wealth, shed that one’s blood, beaten this one; so he is repaid from this one’s good deeds and that one’s good deeds. If his good deeds are not sufficient, he remains in debt.”",
+   "pray": "\"O Allah, make us among those who call us to righteousness, truth, justice, morality and virtue; among those who explain what is right, proclaim the truth, exalt justice, and spread love.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«المفلس الحقيقي من أمتي هو الذي يأتي يوم القيامة وقد أدى الصلاة والصوم والزكاة. لقد شتم هذا، وافتراه على ذاك، وأكل مال ذاك، وسفك دم ذاك، وضرب هذا، فيُعطى هذا من إحسانك، وذاك من إحسانك. فإن نفدت إحساناتك، فقد أصبح مديناً»",
+   "pray": "\"يا الله، اجعلنا من أولئك الذين يدعوننا إلى الحق والحقيقة والعدل والأخلاق والفضيلة، ومن أولئك الذين يشرحون الحق، وينشرون الحقيقة، ويرفعون شأن العدل، وينشرون المحبة.\"",
+   "machine": true
+  }
+ }
+}

@@ -1,33 +1,33 @@
 {
- "date": "2026-12-28",
- "dayOfYear": 362,
- "verse": "“Allah, sözlerin en güzelini; (yani âyetleri güzellikte) birbirine benzeyen, (hüküm ve öğütleri) tekrarlanan bir kitap olarak (Kur’an’ı) indirmiştir. Rab’lerinden korkanların tenleri onun etkisiyle ürperir. \nArdından tenleri ve kalpleri Allah’ın zikrine karşı yumuşar…” ",
- "verseSource": "(Zümer, 39/23)",
- "hadith": "“Üç şey ölenin ardından (mezara) kadar gider: Ailesi, malı ve ameli.Bunlardan ikisi döner, birisi kalır. Dönenler ailesi ve malıdır, kalan ise amelidir.\"  ",
- "hadithSource": "(Buhârî, \"Rikak\", 42; Müslim, \"Zühd\", 5)",
- "pray": "\"Bizleri, dünyanın neresinde olursa olsun açların, yoksulların, mahrumların, mağdurların, zulme uğramışların haklarına dikkat kesilenlerden, onların dertleriyle \ndertlenenlerden, acılarına ortak olanlardan eyle Allah’ım.\"",
+ "date": "2026-12-29",
+ "dayOfYear": 363,
+ "verse": "\"...Hiç bilenlerle bilmeyenler bir olur mu?..\" ",
+ "verseSource": "(Zümer, 39/9)",
+ "hadith": "“Ümmetimden gerçek müflis, kıyamet günü namazla, oruçla, zekâtla gelir. Şuna sövmüş, buna iftira etmiş, bunun malını yemiş, şunun kanını dökmüş, bunu dövmüş, buna şu iyiliğinden, şuna şu iyiliğinden verilir. Eğer iyilikleri yetmeden tükenirse, borçlu oldu",
+ "hadithSource": "(Müslim, “Birr”, 59)",
+ "pray": "\"Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.\" ",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Allah hat die beste Botschaft offenbart, ein Buch mit gleichartigen, sich wiederholenden (Versen), vor dem die Haut derjenigen, die ihren Herrn fürchten, erschauert. Hierauf werden ihre Haut und ihr Herz weich (und neigen sich) zu Allahs Gedenken hin. Das ist Allahs Rechtleitung. Er leitet damit recht, wen Er will. Und wen Allah in die Irre gehen läßt, der hat niemanden, der ihn rechtleitet.",
+   "verse": "Ist etwa einer, der sich zu (verschiedenen) Stunden der Nacht in demütiger Andacht befindet, (ob er) sich niederwirft oder aufrecht steht, der sich vor dem Jenseits vorsieht und auf seines Herrn Barmherzigkeit hofft ...? - Sag: Sind etwa dieje nigen, die wissen, und diejenigen, die nicht wissen, gleich? Doch bedenken nur diejenigen, die Verstand besitzen.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Drei Dinge begleiten den Verstorbenen bis zum Grab: seine Familie, sein Vermögen und seine Taten. Zwei davon kehren zurück, eines bleibt zurück. Die beiden, die zurückkehren, sind seine Familie und sein Vermögen, das, was zurückbleibt, sind seine Taten.“",
-   "pray": "„Mache uns, o Gott, zu Menschen, die überall auf der Welt ein offenes Ohr für die Rechte der Hungrigen, der Armen, der Benachteiligten, der Geschädigten und der Unterdrückten haben, die sich \nihre Sorgen zu eigen machen und an ihrem Leid teilhaben.“",
+   "hadith": "„Der wahrhaft Bankrotte aus meiner Umma kommt am Tag des Jüngsten Gerichts mit Gebet, Fasten und Zakat. Er hat diesen beschimpft, jenen verleumdet, dessen Vermögen verschlungen, dessen Blut vergossen, diesen geschlagen; ihm wird von dieser guten Tat und jenem von jener guten Tat zugerechnet. Wenn seine guten Taten nicht ausreichen, ist er verschuldet.“",
+   "pray": "„Mache uns, o Gott, zu denen, die zu Recht, Wahrheit, Gerechtigkeit, Moral und Tugend aufrufen, die das Recht verkünden, die die Wahrheit verbreiten, die die Gerechtigkeit preisen und die Liebe verbreiten.“",
    "machine": true
   },
   "en": {
-   "verse": "Allah has sent down the best statement, a Book (this Quran), its parts resembling each other in goodness and truth, oft-repeated. The skins of those who fear their Lord shiver from it (when they recite it or hear it). Then their skin and their heart soften to the remembrance of Allah. That is the guidance of Allah. He Guides therewith whom He pleases and whomever Allah sends astray, for him there is no guide.",
+   "verse": "Is one who is obedient to Allah, prostrating himself or standing (in prayer) during the hours of the night, fearing the Hereafter and hoping for the Mercy of his Lord (like one who disbelieves)? Say: \"Are those who know equal to those who know not?\" It is only men of understanding who will remember (i.e. get a lesson from Allah's Signs and Verses).",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Three things follow the deceased to the grave: their family, their wealth and their deeds. Two of these return, whilst one remains. Those that return are their family and their wealth; the one that remains is their deeds.”",
-   "pray": "\"O Allah, make us among those who, wherever they may be in the world, are attentive to the rights of the hungry, the poor, the deprived, the oppressed and those who have suffered injustice; among those who \nshare in their troubles and sympathise with their suffering.\"",
+   "hadith": "“The truly bankrupt among my ummah is the one who, on the Day of Judgement, comes with prayer, fasting and zakat. He has reviled this one, slandered that one, consumed this one’s wealth, shed that one’s blood, beaten this one; so he is repaid from this one’s good deeds and that one’s good deeds. If his good deeds are not sufficient, he remains in debt.”",
+   "pray": "\"O Allah, make us among those who call us to righteousness, truth, justice, morality and virtue; among those who explain what is right, proclaim the truth, exalt justice, and spread love.\"",
    "machine": true
   },
   "ar": {
-   "verse": "ٱللَّهُ نَزَّلَ أَحْسَنَ ٱلْحَدِيثِ كِتَٰبًۭا مُّتَشَٰبِهًۭا مَّثَانِىَ تَقْشَعِرُّ مِنْهُ جُلُودُ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُمْ ثُمَّ تَلِينُ جُلُودُهُمْ وَقُلُوبُهُمْ إِلَىٰ ذِكْرِ ٱللَّهِ ۚ ذَٰلِكَ هُدَى ٱللَّهِ يَهْدِى بِهِۦ مَن يَشَآءُ ۚ وَمَن يُضْلِلِ ٱللَّهُ فَمَا لَهُۥ مِنْ هَادٍ",
+   "verse": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«ثلاثة أشياء تتبع الميت حتى (القبر): أهله، وماله، وأعماله. اثنان منها يعودان، وواحد يبقى. العائدان هما أهله وماله، والباقي هو أعماله.»",
-   "pray": "\"يا الله، اجعلنا من أولئك الذين يولون اهتمامًا بحقوق الجياع والفقراء والمحرومين والمظلومين والمعتدى عليهم أينما كانوا في العالم، ومن أولئك الذين \nيتألمون لألمهم، ويشاركونهم آلامهم.\"",
+   "hadith": "«المفلس الحقيقي من أمتي هو الذي يأتي يوم القيامة وقد أدى الصلاة والصوم والزكاة. لقد شتم هذا، وافتراه على ذاك، وأكل مال ذاك، وسفك دم ذاك، وضرب هذا، فيُعطى هذا من إحسانك، وذاك من إحسانك. فإن نفدت إحساناتك، فقد أصبح مديناً»",
+   "pray": "\"يا الله، اجعلنا من أولئك الذين يدعوننا إلى الحق والحقيقة والعدل والأخلاق والفضيلة، ومن أولئك الذين يشرحون الحق، وينشرون الحقيقة، ويرفعون شأن العدل، وينشرون المحبة.\"",
    "machine": true
   }
  }
