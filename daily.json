@@ -1,33 +1,33 @@
 {
- "date": "2026-12-29",
- "dayOfYear": 363,
- "verse": "\"...Hiç bilenlerle bilmeyenler bir olur mu?..\" ",
- "verseSource": "(Zümer, 39/9)",
- "hadith": "“Ümmetimden gerçek müflis, kıyamet günü namazla, oruçla, zekâtla gelir. Şuna sövmüş, buna iftira etmiş, bunun malını yemiş, şunun kanını dökmüş, bunu dövmüş, buna şu iyiliğinden, şuna şu iyiliğinden verilir. Eğer iyilikleri yetmeden tükenirse, borçlu oldu",
- "hadithSource": "(Müslim, “Birr”, 59)",
- "pray": "\"Bizleri hakka, hakikate, adalete, ahlak ve fazilete çağıranlardan, hakkı anlatanlardan, hakikati duyuranlardan, adaleti yüceltenlerden, sevgiyi yayanlardan eyle Allah’ım.\" ",
+ "date": "2026-12-30",
+ "dayOfYear": 364,
+ "verse": "\"Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.\"",
+ "verseSource": "(Tegâbün, 64/11)",
+ "hadith": "“Verdiği hükümlerde, ailesinin ve halkın yönetiminde adaletli davranan yöneticiler, kıyamet gününde Allah Teâlâ’nın yanında nurdan yüksek koltuklar üzerinde otururlar.”",
+ "hadithSource": "(Müslim, \"İmâre\", 18)",
+ "pray": "\"Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.\"",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Ist etwa einer, der sich zu (verschiedenen) Stunden der Nacht in demütiger Andacht befindet, (ob er) sich niederwirft oder aufrecht steht, der sich vor dem Jenseits vorsieht und auf seines Herrn Barmherzigkeit hofft ...? - Sag: Sind etwa dieje nigen, die wissen, und diejenigen, die nicht wissen, gleich? Doch bedenken nur diejenigen, die Verstand besitzen.",
+   "verse": "Kein Unglück trifft (jemanden), außer mit Allahs Erlaubnis. Und wer an Allah glaubt, dessen Herz leitet Er recht. Und Allah weiß über alles Bescheid.",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Der wahrhaft Bankrotte aus meiner Umma kommt am Tag des Jüngsten Gerichts mit Gebet, Fasten und Zakat. Er hat diesen beschimpft, jenen verleumdet, dessen Vermögen verschlungen, dessen Blut vergossen, diesen geschlagen; ihm wird von dieser guten Tat und jenem von jener guten Tat zugerechnet. Wenn seine guten Taten nicht ausreichen, ist er verschuldet.“",
-   "pray": "„Mache uns, o Gott, zu denen, die zu Recht, Wahrheit, Gerechtigkeit, Moral und Tugend aufrufen, die das Recht verkünden, die die Wahrheit verbreiten, die die Gerechtigkeit preisen und die Liebe verbreiten.“",
+   "hadith": "„Die Herrscher, die in ihren Urteilen gegenüber ihrer Familie und ihrem Volk gerecht handeln, werden am Tag des Jüngsten Gerichts an der Seite Allahs, des Allmächtigen, auf hohen Thronen aus Licht sitzen.“",
+   "pray": "„Befreie uns von unseren Unreinheiten, reinige uns von unseren Sünden, o Gott.“",
    "machine": true
   },
   "en": {
-   "verse": "Is one who is obedient to Allah, prostrating himself or standing (in prayer) during the hours of the night, fearing the Hereafter and hoping for the Mercy of his Lord (like one who disbelieves)? Say: \"Are those who know equal to those who know not?\" It is only men of understanding who will remember (i.e. get a lesson from Allah's Signs and Verses).",
+   "verse": "No calamity befalls, but with the Leave [i.e. decision and Qadar (Divine Preordainments)] of Allah, and whosoever believes in Allah, He guides his heart [to the true Faith with certainty, i.e. what has befallen him was already written for him by Allah from the Qadar (Divine Preordainments)], and Allah is the All-Knower of everything.",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“The truly bankrupt among my ummah will come on the Day of Judgement with their prayers, fasting and zakat. He has reviled this one, slandered that one, consumed this one’s wealth, shed that one’s blood, beaten this one; so he is repaid from this one’s good deeds and that one’s good deeds. If his good deeds are not sufficient, he remains in debt.”",
-   "pray": "\"O Allah, make us among those who call us to righteousness, truth, justice, morality and virtue; among those who explain what is right, proclaim the truth, exalt justice, and spread love.\"",
+   "hadith": "“Rulers who act justly in their rulings, both towards their families and the people, will sit on lofty thrones of light in the presence of Allah the Almighty on the Day of Judgement.”",
+   "pray": "\"Purify us of our impurities, O God, and cleanse us of our sins.\"",
    "machine": true
   },
   "ar": {
-   "verse": "أَمَّنْ هُوَ قَٰنِتٌ ءَانَآءَ ٱلَّيْلِ سَاجِدًۭا وَقَآئِمًۭا يَحْذَرُ ٱلْءَاخِرَةَ وَيَرْجُوا۟ رَحْمَةَ رَبِّهِۦ ۗ قُلْ هَلْ يَسْتَوِى ٱلَّذِينَ يَعْلَمُونَ وَٱلَّذِينَ لَا يَعْلَمُونَ ۗ إِنَّمَا يَتَذَكَّرُ أُو۟لُوا۟ ٱلْأَلْبَٰبِ",
+   "verse": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ ۚ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«المفلس الحقيقي من أمتي هو الذي يأتي يوم القيامة وقد أدى الصلاة والصوم والزكاة. لقد شتم هذا، وافتراه على ذاك، وأكل مال ذاك، وسفك دم ذاك، وضرب هذا، فيُعطى هذا من إحسان ذاك، وذاك من إحسان ذاك. فإن نفدت إحساناته، أصبح مديناً»",
-   "pray": "\"يا الله، اجعلنا من أولئك الذين يدعوننا إلى الحق والحقيقة والعدل والأخلاق والفضيلة، ومن أولئك الذين يشرحون الحق، وينشرون الحقيقة، ويرفعون شأن العدل، وينشرون المحبة.\"",
+   "hadith": "«إن الحكام الذين يتصرفون بعدل في أحكامهم تجاه أسرهم وشعبهم، سيجلسون في يوم القيامة على مقاعد عالية من نور في حضرة الله عز وجل.»",
+   "pray": "\"طهرنا من أوساخنا، وطهرنا من ذنوبنا يا الله.\"",
    "machine": true
   }
  }
