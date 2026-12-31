@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-31",
+ "dayOfYear": 365,
+ "verse": "\"Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.\"",
+ "verseSource": "(Tegâbün, 64/12)",
+ "hadith": "“Vücutta bir et parçası vardır. O sağlamsa, bütün vücut sağlam olur; o bozulursa bütün vücut bozulur. İyi bilin ki, işte o et parçası kalptir.” ",
+ "hadithSource": "(Buharî, “İman”, 39)",
+ "pray": "\"Bizlere hayırlı işler, helâl ve bereketli kazançlar nasip eyle Allah'ım.\"",
+ "praySource": "",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Und gehorcht Allah und gehorcht dem Gesandten. Wenn ihr euch jedoch abkehrt, so obliegt Unserem Gesandten nur die deutliche Übermittlung (der Botschaft).",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Es gibt ein Stück Fleisch im Körper. Ist es gesund, so ist der ganze Körper gesund; ist es krank, so ist der ganze Körper krank. Seid euch bewusst: Dieses Stück Fleisch ist das Herz.“",
+   "pray": "„O Allah, gewähre uns gute Taten und einen rechtmäßigen und segensreichen Verdienst.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Obey Allah, and obey the Messenger (Muhammad SAW), but if you turn away, then the duty of Our Messenger is only to convey (the Message) clearly.",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“There is a part of the body. If it is sound, the whole body is sound; if it is diseased, the whole body is diseased. Know this well: that part of the body is the heart.”",
+   "pray": "\"O Allah, grant us righteous deeds and lawful, bountiful earnings.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "وَأَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ ۚ فَإِن تَوَلَّيْتُمْ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلْبَلَٰغُ ٱلْمُبِينُ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«هناك جزء من الجسد. إذا كان سليمًا، كان الجسد كله سليمًا؛ وإذا فسد، فسد الجسد كله. فاعلموا جيدًا أن هذا الجزء هو القلب.»",
+   "pray": "\"يا الله، اجعل لنا الأعمال الصالحة، والرزق الحلال والبارك.\"",
+   "machine": true
+  }
+ }
+}

@@ -1,33 +1,33 @@
 {
- "date": "2026-12-30",
- "dayOfYear": 364,
- "verse": "\"Allah'ın izni olmaksızın hiçbir musibet başa gelmez. Kim Allah'a inanırsa, Allah onun kalbini doğruya iletir. Allah her şeyi hakkıyla bilendir.\"",
- "verseSource": "(Tegâbün, 64/11)",
- "hadith": "“Verdiği hükümlerde, ailesinin ve halkın yönetiminde adaletli davranan yöneticiler, kıyamet gününde Allah Teâlâ’nın yanında nurdan yüksek koltuklar üzerinde otururlar.”",
- "hadithSource": "(Müslim, \"İmâre\", 18)",
- "pray": "\"Kirlerimizden arındır, günahlarımızdan temizle bizi Allah’ım.\"",
+ "date": "2026-12-31",
+ "dayOfYear": 365,
+ "verse": "\"Allah'a itaat edin, peygambere de itaat edin. Eğer yüz çevirirseniz, bilin ki elçimize düşen sadece apaçık bir tebliğdir.\"",
+ "verseSource": "(Tegâbün, 64/12)",
+ "hadith": "“Vücutta bir et parçası vardır. O sağlamsa, bütün vücut sağlam olur; o bozulursa bütün vücut bozulur. İyi bilin ki, işte o et parçası kalptir.” ",
+ "hadithSource": "(Buharî, “İman”, 39)",
+ "pray": "\"Bizlere hayırlı işler, helâl ve bereketli kazançlar nasip eyle Allah'ım.\"",
  "praySource": "",
  "source": "T.C. Diyanet İşleri Başkanlığı",
  "translations": {
   "de": {
-   "verse": "Kein Unglück trifft (jemanden), außer mit Allahs Erlaubnis. Und wer an Allah glaubt, dessen Herz leitet Er recht. Und Allah weiß über alles Bescheid.",
+   "verse": "Und gehorcht Allah und gehorcht dem Gesandten. Wenn ihr euch jedoch abkehrt, so obliegt Unserem Gesandten nur die deutliche Übermittlung (der Botschaft).",
    "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
-   "hadith": "„Die Herrscher, die in ihren Urteilen gegenüber ihrer Familie und ihrem Volk gerecht handeln, werden am Tag des Jüngsten Gerichts an der Seite Allahs, des Allmächtigen, auf hohen Thronen aus Licht sitzen.“",
-   "pray": "„Befreie uns von unseren Unreinheiten, reinige uns von unseren Sünden, o Gott.“",
+   "hadith": "„Es gibt ein Stück Fleisch im Körper. Ist es gesund, so ist der ganze Körper gesund; ist es krank, so ist der ganze Körper krank. Seid euch bewusst: Dieses Stück Fleisch ist das Herz.“",
+   "pray": "„O Allah, gewähre uns gute Taten und einen rechtmäßigen und segensreichen Verdienst.“",
    "machine": true
   },
   "en": {
-   "verse": "No calamity befalls, but with the Leave [i.e. decision and Qadar (Divine Preordainments)] of Allah, and whosoever believes in Allah, He guides his heart [to the true Faith with certainty, i.e. what has befallen him was already written for him by Allah from the Qadar (Divine Preordainments)], and Allah is the All-Knower of everything.",
+   "verse": "Obey Allah, and obey the Messenger (Muhammad SAW), but if you turn away, then the duty of Our Messenger is only to convey (the Message) clearly.",
    "verseCredit": "Hilali & Khan, King Fahd Complex",
-   "hadith": "“Rulers who act justly in their rulings towards their families and their people will, on the Day of Judgement, sit upon lofty thrones of light in the presence of Allah the Almighty.”",
-   "pray": "\"Purify us of our impurities, O God, and cleanse us of our sins.\"",
+   "hadith": "“There is a part of the body. If it is sound, the whole body is sound; if it is diseased, the whole body is diseased. Know this well: that part of the body is the heart.”",
+   "pray": "\"O Allah, grant us righteous deeds and lawful, bountiful earnings.\"",
    "machine": true
   },
   "ar": {
-   "verse": "مَآ أَصَابَ مِن مُّصِيبَةٍ إِلَّا بِإِذْنِ ٱللَّهِ ۗ وَمَن يُؤْمِنۢ بِٱللَّهِ يَهْدِ قَلْبَهُۥ ۚ وَٱللَّهُ بِكُلِّ شَىْءٍ عَلِيمٌۭ",
+   "verse": "وَأَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ ۚ فَإِن تَوَلَّيْتُمْ فَإِنَّمَا عَلَىٰ رَسُولِنَا ٱلْبَلَٰغُ ٱلْمُبِينُ",
    "verseCredit": "Mushaf (Uthmani)",
-   "hadith": "«إن الحكام الذين يتصرفون بعدل في أحكامهم تجاه أسرهم وشعبهم، سيجلسون في يوم القيامة على مقاعد عالية من نور في حضرة الله عز وجل.»",
-   "pray": "\"طهرنا من آثامنا، وطهرنا من ذنوبنا يا الله.\"",
+   "hadith": "«هناك جزء من الجسد. إذا كان سليمًا، كان الجسد كله سليمًا؛ وإذا فسد، فسد الجسد كله. فاعلموا جيدًا أن هذا الجزء هو القلب.»",
+   "pray": "\"يا الله، اجعل لنا الأعمال الصالحة، والرزق الحلال والبارك.\"",
    "machine": true
   }
  }
