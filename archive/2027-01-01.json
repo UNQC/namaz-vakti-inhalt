@@ -1,0 +1,34 @@
+{
+ "date": "2027-01-01",
+ "dayOfYear": 1,
+ "verse": "“... O Allah ki, yer ve göklerin hükümranlığı O’nundur.O’ndan başka hiçbir ilâh yoktur. O, diriltir ve öldürür. Şu hâlde Allah’a bir de O’na ve sözlerine inanan Resûl’üne, o ümmî (okuması yazması olmayan) Peygamber’e iman edin ve ona uyun ki doğru yolu bulasınız.” ",
+ "verseSource": "(A’râf, 7/158)",
+ "hadith": "“İki haslet vardır ki bir müminde asla beraber olmaz: Cimrilik ve kötü ahlak” ",
+ "hadithSource": "(Tirmizî, “Birr”, 41)",
+ "pray": "\"(Allah'ım!) Kulun ve Peygamberin Muhammed (s.a.s)’in istediği şeyleri Senden istiyorum. Kulun ve Peygamberin Muhammed (s.a.s.)’in Sana sığındığı şeylerden ben de Sana sığınıyorum. Hakkımda hükmettiğin işlerin sonucunu hayır yapmanı istiyorum.\"",
+ "praySource": "(Hâkim, \"De’avât\", No: 1914; bk. İbn Hıbbân, \"Ed’ıye\", No: 869; İbn Ebî Şeybe, \"Dua\", 32, No: 29336)",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Sag: O ihr Menschen, ich bin der Gesandte Allahs an euch alle, Dem die Herrschaft der Himmel und der Erde gehört. Es gibt keinen Gott außer Ihm. Er macht lebendig und läßt sterben. So glaubt an Allah und Seinen Gesandten, den schriftunkundigen Propheten, der an Allah und Seine Worte glaubt, und folgt ihm, auf daß ihr rechtgeleitet sein möget!",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Es gibt zwei Eigenschaften, die bei einem Gläubigen niemals zusammenvorkommen: Geiz und schlechter Charakter.“",
+   "pray": "„(O Allah!) Ich bitte Dich um das, was Dein Diener und Dein Prophet Muhammad (s.a.s.) von Dir erbittet. Vor all dem, wovor sich Dein Diener und Prophet Muhammad (s.a.s.) bei Dir in Sicherheit gesucht hat, suche auch ich bei Dir Zuflucht. Ich bitte Dich, dass das Ergebnis der Angelegenheiten, über die Du in Bezug auf mich entschieden hast, zum Guten wendet.“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Say (O Muhammad SAW): \"O mankind! Verily, I am sent to you all as the Messenger of Allah - to Whom belongs the dominion of the heavens and the earth. La ilaha illa Huwa (none has the right to be worshipped but He); It is He Who gives life and causes death. So believe in Allah and His Messenger (Muhammad SAW), the Prophet who can neither read nor write (i.e. Muhammad SAW) who believes in Allah and His Words [(this Quran), the Taurat (Torah) and the Injeel (Gospel) and also Allah's Word: \"Be!\" - and he was, i.e. 'Iesa (Jesus) son of Maryam (Mary)], and follow him so that you may be guided.\"",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“There are two traits that never coexist in a believer: stinginess and bad character”",
+   "pray": "\"(O Allah!) I ask of You the things that Your servant and Prophet Muhammad (peace be upon him) asked of You. I, too, seek refuge in You from the very things from which Your servant and Prophet Muhammad (peace be upon him) sought refuge in You. I ask that You make the outcome of the matters You have decreed concerning me a good one.\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "قُلْ يَٰٓأَيُّهَا ٱلنَّاسُ إِنِّى رَسُولُ ٱللَّهِ إِلَيْكُمْ جَمِيعًا ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ ۖ لَآ إِلَٰهَ إِلَّا هُوَ يُحْىِۦ وَيُمِيتُ ۖ فَـَٔامِنُوا۟ بِٱللَّهِ وَرَسُولِهِ ٱلنَّبِىِّ ٱلْأُمِّىِّ ٱلَّذِى يُؤْمِنُ بِٱللَّهِ وَكَلِمَٰتِهِۦ وَٱتَّبِعُوهُ لَعَلَّكُمْ تَهْتَدُونَ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«هناك صفتان لا تجتمعان أبدًا في المؤمن: البخل وسوء الأخلاق»",
+   "pray": "\"(يا الله!) أطلب منك ما يطلبه عبدك ونبيك محمد (صلى الله عليه وسلم). وألتمس منك الحماية مما لجأ إليك عبده ونبيه محمد (صلى الله عليه وسلم) من أجله. وأسألك أن تجعل عاقبة ما قضيت به في أمري خيرًا.\"",
+   "machine": true
+  }
+ }
+}
