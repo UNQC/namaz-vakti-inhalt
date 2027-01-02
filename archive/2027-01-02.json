@@ -1,0 +1,34 @@
+{
+ "date": "2027-01-02",
+ "dayOfYear": 2,
+ "verse": "“Sen af yolunu tut, iyiliği emret, cahillerden yüz çevir.”",
+ "verseSource": "(A’râf, 7/199)",
+ "hadith": "“İki haslet vardır ki bir müminde asla beraber olmaz: Cimrilik ve kötü ahlak” ",
+ "hadithSource": "(Tirmizî, “Birr”, 41)",
+ "pray": "\"...(Allah’ım!) Duamı kabul eyle. Allah’ım! Senden gelecekte olacak şeylerin hayırlı olanlarını, yaptıklarımın hayırlısını, gizli şeylerin hayırlısını, \naçık olan şeylerin hayırlısını ve cennette yüksek dereceler istiyorum…\"",
+ "praySource": "(Hâkim, \"De’avât\", No:1911)",
+ "source": "T.C. Diyanet İşleri Başkanlığı",
+ "translations": {
+  "de": {
+   "verse": "Nimm den Überschuß, gebiete das allgemein Gute und wende dich von den Toren ab!",
+   "verseCredit": "Bubenheim & Elyas, König-Fahd-Komplex",
+   "hadith": "„Es gibt zwei Eigenschaften, die bei einem Gläubigen niemals zusammenvorkommen: Geiz und schlechter Charakter.“",
+   "pray": "„...(O Gott!) Erhöre mein Gebet. O Gott! Ich bitte Dich um das Gute in den zukünftigen Ereignissen, um das Gute in meinen Taten, um das Gute im Verborgenen, \num das Gute im Offenen und um hohe Ränge im Paradies…“",
+   "machine": true
+  },
+  "en": {
+   "verse": "Show forgiveness, enjoin what is good, and turn away from the foolish (i.e. don't punish them).",
+   "verseCredit": "Hilali & Khan, King Fahd Complex",
+   "hadith": "“There are two traits that never coexist in a believer: stinginess and bad character”",
+   "pray": "\"...(O Allah!) Grant my prayer. O Allah! I ask of You the best of what is to come, the best of what I have done, the best of what is hidden, \nthe best of what is manifest, and high ranks in Paradise...\"",
+   "machine": true
+  },
+  "ar": {
+   "verse": "خُذِ ٱلْعَفْوَ وَأْمُرْ بِٱلْعُرْفِ وَأَعْرِضْ عَنِ ٱلْجَٰهِلِينَ",
+   "verseCredit": "Mushaf (Uthmani)",
+   "hadith": "«هناك صفتان لا تجتمعان أبدًا في المؤمن: البخل وسوء الأخلاق»",
+   "pray": "\"...(يا الله!) استجب دعائي. يا الله! أسألك خير ما سيحدث في المستقبل، وخير ما فعلت، وخير ما هو خفي، \nوخير ما هو ظاهر، وأعلى الدرجات في الجنة...\"",
+   "machine": true
+  }
+ }
+}
